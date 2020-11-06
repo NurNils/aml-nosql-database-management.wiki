@@ -9,8 +9,29 @@
         * [1.2.4 Edit files](#124-edit-files)
         * [1.2.5 Delete files](#125-delete-files)
 * [2. Product Requirements](#2-product-requirements)
-    * [2.1 /LF10/Upload files](#21-product-environment)
-    * [2.2 Use Cases](#12-use-cases)
+    * [2.1 /LF10/Upload files](#21-lf10upload-files)
+    * [2.2 /LF20/Conversion from XML to JSON](#22-lf20conversion-from-xml-to-json)
+    * [2.3 /LF30/Download files](#23-lf30download-files)
+    * [2.4 /LF40/Edit files](#24-lf40edit-files)
+    * [2.5 /LF50/Delete files](#25-lf50delete-files)
+    * [2.6 /LF60/Search for files](#26-lf60search-for-files)
+    * [2.7 /LF70/List all files](#27-lf70list-all-files)
+    * [2.8 /LF80/Graphical User Interface](#28-lf80graphical-user-interface)
+    * [2.9 /LF90/Database](#29-lf90database)
+    * [2.10 /LF100/Backend](#210-lf100backend)
+* [3. Product Data](#3-product-data)
+    * [3.1 User](#31-user)
+    * [3.2 Graphical User Interface](#32-graphical-user-interface)
+    * [3.3 Backend](#33-backend)
+* [4. Product Data](#4-product-data)
+    * [4.1 /NF10/Graphical User Interface](#41-nf10graphical-user-interface)
+    * [4.2 /NF20/Backend](#42-nf20backend)
+    * [4.3 /NF30/Database](#43-nf30database)
+    * [4.4 /NF40/Availability](#44-nf40availability)
+    * [4.5 /NF50/System Environment](#45-nf50system-environment)
+* [References](#references)
+* [Glossar](#glossar)
+
 # Changelog
 | Version  | Date          | Author         | Comment                    |
 | -------- |---------------|----------------|----------------------------|
@@ -119,7 +140,7 @@ The system should run on any operating system with a web browser installed.
 
 [6] [http://developer.mozilla.org/en-US/docs/Learn/Serverside/Express_Nodejs/Introduction](http://developer.mozilla.org/en-US/docs/Learn/Serverside/Express_Nodejs/Introduction)
 
-# 7. Glossar
+# Glossar
 **AML** Automation Markup Language is an open standard data format for storing and 
 exchanging plant planning data. 
 
