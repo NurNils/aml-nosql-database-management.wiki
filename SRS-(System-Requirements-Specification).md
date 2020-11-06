@@ -65,7 +65,8 @@ This project will be implemented with a graphical user interface.
 The user will have the ability to access the graphical user interface and upload Automa-tionML files in XML format, which will be saved into a database. He can then download, edit and delete the entries through the web-page. The user can also search for a saved file based on the ID.
 
 ### 1.2.1 <UC.001> Upload AML files
-<table>
+<table style="text-align: left">
+<colgroup><col style="width: 200px"><col></colgroup>
 <tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: File upload</td></tr>
 <tr><th>Use Cases Objective:</th><td>User wants to upload an AML file using a web-interface</td></tr>
 <tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
