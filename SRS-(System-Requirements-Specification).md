@@ -105,3 +105,25 @@ The system should run on any operating system with a web browser installed.
 [5] [http://expressjs.com](http://expressjs.com)
 
 [6] [http://developer.mozilla.org/en-US/docs/Learn/Serverside/Express_Nodejs/Introduction](http://developer.mozilla.org/en-US/docs/Learn/Serverside/Express_Nodejs/Introduction)
+
+# 7. Glossar
+**AML** Automation Markup Language is an open standard data format for storing and 
+exchanging plant planning data. 
+
+**Angular** Angular is a TypeScript based front-end framework which is published as open source software ExpressJS    
+
+**ExpressJS** is the most popular Node web framework and is the underlying library for several other popular Node web frameworks. It provides many mechanisms.  
+
+**GUI** Graphical User Interface 
+
+**MongoDB** MongoDB is a document-oriented NoSQL database used for high volume data 
+storage. 
+
+**NodeJS** NodeJS is a JavaScript free and open source cross-platform for server-side 
+programming that allows users to build network applications quickly.
+
+**XML** Extensible Markup Language is a markup language to save data in an organized way, to make it human- and machine-readable.
+
+**REST** Representational State Transfer
+
+**API** Application Programming Interface
