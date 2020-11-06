@@ -64,6 +64,18 @@ MongoDB is a document-oriented NoSQL database used for high volume data storage.
 This project will be implemented with a graphical user interface. 
 The user will have the ability to access the graphical user interface and upload Automa-tionML files in XML format, which will be saved into a database. He can then download, edit and delete the entries through the web-page. The user can also search for a saved file based on the ID.
 
+### 1.2.1 <UC.001> Upload AML files
+<table>
+<tr><th>Related Business Process:</th><td><BP.001 >: File upload</td></tr>
+<tr><th>Use Cases Objective:</th><td>User wants to upload an AML file using a web-interface</td></tr>
+<tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
+<tr><th>Precondition:</th><td>-The web interface and backend server must be active<br>
+-The file to be uploaded must be an AML file</td></tr>
+<tr><th>Postcondition on success:</th><td>The page should not be closed while the user is uploading the file.</td></tr>
+<tr><th>Involved roles:</th><td>User and AML Database web interface</td></tr>
+<tr><th>Triggering Event:</th><td>Opening the web interface in the browser, click-ing on the upload button and then selecting a local AML file.</td></tr>
+</table>
+
 # 2. Product Requirements
 The following functionalities shall be supported by the system.
 
