@@ -60,13 +60,13 @@ Angular is a TypeScript based front-end framework which is published as open sou
 
 MongoDB is a document-oriented NoSQL database used for high volume data storage. In-stead of using tables and rows as in the traditional relational databases, MongoDB makes use of collections and documents. Documents consist of key-value pairs which are the basic unit of data in MongoDB. [2]
 
-![Product Environment](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/product-environment.png "Product Environment")
+![Product Environment](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/product-environment.jpg "Product Environment")
 
 ## 1.2 Use Cases
 This project will be implemented with a graphical user interface. 
 The user will have the ability to access the graphical user interface and upload Automa-tionML files in XML format, which will be saved into a database. He can then download, edit and delete the entries through the web-page. The user can also search for a saved file based on the ID.
 
-![Use Case Overview Diagram](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/use-case-overview-diagram.png "Use Case Overview Diagram")
+![Use Case Overview Diagram](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/use-case-overview-diagram.jpg "Use Case Overview Diagram")
 
 ### 1.2.1 <UC.001> Upload AML files
 <table>
