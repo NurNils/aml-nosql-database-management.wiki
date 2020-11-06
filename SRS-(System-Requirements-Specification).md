@@ -65,8 +65,7 @@ This project will be implemented with a graphical user interface.
 The user will have the ability to access the graphical user interface and upload Automa-tionML files in XML format, which will be saved into a database. He can then download, edit and delete the entries through the web-page. The user can also search for a saved file based on the ID.
 
 ### 1.2.1 <UC.001> Upload AML files
-<table style="text-align: left">
-<colgroup><col style="width: 200px"><col></colgroup>
+<table>
 <tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: File upload</td></tr>
 <tr><th>Use Cases Objective:</th><td>User wants to upload an AML file using a web-interface</td></tr>
 <tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
@@ -75,6 +74,50 @@ The user will have the ability to access the graphical user interface and upload
 <tr><th>Postcondition on success:</th><td>The page should not be closed while the user is uploading the file.</td></tr>
 <tr><th>Involved roles:</th><td>User and AML Database web interface</td></tr>
 <tr><th>Triggering Event:</th><td>Opening the web interface in the browser, click-ing on the upload button and then selecting a local AML file.</td></tr>
+</table>
+
+### 1.2.2 <UC.002> Search for existing files
+<table>
+<tr><th>Related Business Process:</th><td>&lt;BP.003 &gt;: Search function</td></tr>
+<tr><th>Use Cases Objective:</th><td>User wants to search for an existing file in the web interface</td></tr>
+<tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
+<tr><th>Precondition:</th><td>-The web interface and backend server must be active</td></tr>
+<tr><th>Postcondition on success:</th><td>The page should not be closed during the search process.</td></tr>
+<tr><th>Involved roles:</th><td>User and AML Database web interface</td></tr>
+<tr><th>Triggering Event:</th><td>Opening the web interface in the browser, typing in the search input field and pressing enter, to confirm to input</td></tr>
+</table>
+
+### 1.2.3 <UC.003> Download files
+<table>
+<tr><th>Related Business Process:</th><td>&lt;BP.002 &gt;: Manage saved files</td></tr>
+<tr><th>Use Cases Objective:</th><td>User wants to download an existing file</td></tr>
+<tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
+<tr><th>Precondition:</th><td>-The web interface and backend server must be active</td></tr>
+<tr><th>Postcondition on success:</th><td>The user does not cancel the download</td></tr>
+<tr><th>Involved roles:</th><td>User and AML Database web interface</td></tr>
+<tr><th>Triggering Event:</th><td>Opening the web interface in the browser and clicking on the download button on one of the listed files</td></tr>
+</table>
+
+### 1.2.4 <UC.004> Edit files
+<table>
+<tr><th>Related Business Process:</th><td>&lt;BP.002 &gt;: Manage saved files</td></tr>
+<tr><th>Use Cases Objective:</th><td>User wants to edit a saved file</td></tr>
+<tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
+<tr><th>Precondition:</th><td>-The web interface and backend server must be active</td></tr>
+<tr><th>Postcondition on success:</th><td>The server does not close during the editing process</td></tr>
+<tr><th>Involved roles:</th><td>User and AML Database web interface</td></tr>
+<tr><th>Triggering Event:</th><td>Opening the web interface in the browser and clicking on the edit button on one of the listed files</td></tr>
+</table>
+
+### 1.2.5 <UC.005> Delete files
+<table>
+<tr><th>Related Business Process:</th><td>&lt;BP.002 &gt;: Manage saved files</td></tr>
+<tr><th>Use Cases Objective:</th><td>User wants to delete a saved file</td></tr>
+<tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
+<tr><th>Precondition:</th><td>-The web interface and backend server must be active</td></tr>
+<tr><th>Postcondition on success:</th><td>The server does not close during the deletion process</td></tr>
+<tr><th>Involved roles:</th><td>User and AML Database web interface</td></tr>
+<tr><th>Triggering Event:</th><td>Opening the web interface in the browser and clicking on the delete button on one of the listed files</td></tr>
 </table>
 
 # 2. Product Requirements
