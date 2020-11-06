@@ -95,9 +95,7 @@ The system should run on any operating system with a web browser installed.
 
 # References
 [1] [http://angular.io](http://angular.io)
-
 [2] [http://www.mongodb.com](http://www.mongodb.com)
-
 [3] [http://www.automationml.org/o.red.c/home.html](http://www.automationml.org/o.red.c/home.html)
 [4] [http://nodejs.org/en](http://nodejs.org/en)
 [5] [http://expressjs.com](http://expressjs.com)
