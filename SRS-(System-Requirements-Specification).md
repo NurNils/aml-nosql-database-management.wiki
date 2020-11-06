@@ -75,7 +75,7 @@ The user should have the ability to upload files that are saved locally on the c
        <col span="1" style="width: 70%;">
     </colgroup><tr>
 <th>Input field</th>
-<th>Value Range</th>
+<th>Value Range&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </th>
 </tr><tr>
 <td>File</td>
 <td>File to be uploaded</td>
