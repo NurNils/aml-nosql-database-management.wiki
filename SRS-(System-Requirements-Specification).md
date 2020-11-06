@@ -59,6 +59,7 @@ ExpressJS is the most popular Node web framework and is the underlying library f
 Angular is a TypeScript based front-end framework which is published as open source soft-ware. This framework has been around for almost 10 years and since then countless adapta-tions have been made. The three pillars of Angular are TypeScript, RxJS and Zone.js. [1]
 
 MongoDB is a document-oriented NoSQL database used for high volume data storage. In-stead of using tables and rows as in the traditional relational databases, MongoDB makes use of collections and documents. Documents consist of key-value pairs which are the basic unit of data in MongoDB. [2]
+![alt text](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/product-environment.png "Product Environment")
 
 ## 1.2 Use Cases
 This project will be implemented with a graphical user interface. 
