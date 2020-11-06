@@ -66,7 +66,7 @@ The user will have the ability to access the graphical user interface and upload
 
 ### 1.2.1 <UC.001> Upload AML files
 <table>
-<tr><th>Related Business Process:</th><td>\<BP.001 >: File upload</td></tr>
+<tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: File upload</td></tr>
 <tr><th>Use Cases Objective:</th><td>User wants to upload an AML file using a web-interface</td></tr>
 <tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
 <tr><th>Precondition:</th><td>-The web interface and backend server must be active<br>
