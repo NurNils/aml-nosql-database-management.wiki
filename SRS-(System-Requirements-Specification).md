@@ -146,6 +146,8 @@ The user should have the ability to upload files that are saved locally on the c
 <td>File to be uploaded</td>
 </tr></table>
 
+![Upload button](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/upload-button.png "Upload button")
+
 ### 2.2 /LF20/Conversion from XML to JSON
 When the file upload was successful and is now temporarily saved on the server, the system should convert the file to a JSON format, so it can be saved in a MongoDB database. The file should be converted by writing one JSON object with the file content as a string. If this was successful the user sees a success message that the file was saved. When an error occurs during the conversion process, the user is shown an error.
 <table><tr><th>Input field</th>
@@ -164,6 +166,8 @@ Once the user has uploaded some files and the files are saved to the database, t
 <td>File to be downloaded</td>
 </tr></table>
 
+![Download button](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/download-button.png "Download button")
+
 ### 2.4 /LF40/Edit files
 The user has the ability to edit saved files in the database. He selects a file to be edited and then presses an edit button. The file is converted to text and is shown to the user in the web interface, where he can edit the file. When the user is done with editing, he can save the changes to the database by clicking on a save button. Alternatively, the user can discard the changes by clicking a close button.
 <table><tr><th>Input field</th>
@@ -172,6 +176,8 @@ The user has the ability to edit saved files in the database. He selects a file 
 <td>File</td>
 <td>File to be edited</td>
 </tr></table>
+
+![Edit box](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/edit-field.png "Edit box")
 
 ### 2.5 /LF50/Delete files
 The user can select a file, saved in the database and then click on a delete button, to delete a saved file. When the button is clicked, a confirmation dialog is opened where the user can choose to confirm or cancel the deletion. On confirmation, the system deletes the database record and the user is shown a success message on a successful deletion.
@@ -182,6 +188,8 @@ The user can select a file, saved in the database and then click on a delete but
 <td>File to be deleted</td>
 </tr></table>
 
+![Delete button](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/delete-button.png "Delete button")
+
 ### 2.6 /LF60/Search for files
 The user can search in the database for existing entries using the ID of the file. He can type the ID in a search field on the web page and the application searches in the database for matching entries. The entries that are found, are shown in the user interface in a list of files. He can then select each file and click on it. He also has the ability to filter elements, for ex-ample by name or upload date.
 <table><tr><th>Input field</th>
@@ -191,11 +199,17 @@ The user can search in the database for existing entries using the ID of the fil
 <td>The searched term, used to filter the entries</td>
 </tr></table>
 
+![Search bar](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/search-bar.png "Search bar")
+
 ### 2.7 /LF70/List all files
 The software shall be able to provide the user with the ability to list all files that are saved in the database. In the web-interface, all the entries are listed in boxes with buttons on them, which provides access to the functions listed above. When there are too many entries avail-able for one page, the system provides a pagination system, which allows a more user-friendly listing of the files.
 
+![List of files](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/list-of-files.png "List of files")
+
 ### 2.8 /LF80/Graphical User Interface
 The user is able to interact with the system via a graphical user interface in form of a web-interface based on Angular. It shall provide the user with information about the saved files and the ability to edit, delete, download or upload files with the GUI.
+
+![GUI](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/graphical-user-interface.png "GUI")
 
 ### 2.9 /LF90/Database
 When a file is uploaded to the server it is converted from an AML format to a JSON format so that it can be saved in the MongoDB database. In the database all the files are stored in an efficient way. The content of the files is saved as a string and then converted into one JSON object, so that each file has their own database entry, with the JSON object as the con-tent.
