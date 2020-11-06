@@ -84,7 +84,7 @@ The user will have the ability to access the graphical user interface and upload
 
 ### 1.2.2 <UC.002> Search for existing files
 <table>
-<tr><th>Related Business Process:</th><td>&lt;BP.003 &gt;: Search function</td></tr>
+<tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: Search function</td></tr>
 <tr><th>Use Cases Objective:</th><td>User wants to search for an existing file in the web interface</td></tr>
 <tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
 <tr><th>Precondition:</th><td>-The web interface and backend server must be active</td></tr>
@@ -97,7 +97,7 @@ The user will have the ability to access the graphical user interface and upload
 
 ### 1.2.3 <UC.003> Download files
 <table>
-<tr><th>Related Business Process:</th><td>&lt;BP.002 &gt;: Manage saved files</td></tr>
+<tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: Manage saved files</td></tr>
 <tr><th>Use Cases Objective:</th><td>User wants to download an existing file</td></tr>
 <tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
 <tr><th>Precondition:</th><td>-The web interface and backend server must be active</td></tr>
@@ -110,7 +110,7 @@ The user will have the ability to access the graphical user interface and upload
 
 ### 1.2.4 <UC.004> Edit files
 <table>
-<tr><th>Related Business Process:</th><td>&lt;BP.002 &gt;: Manage saved files</td></tr>
+<tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: Manage saved files</td></tr>
 <tr><th>Use Cases Objective:</th><td>User wants to edit a saved file</td></tr>
 <tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
 <tr><th>Precondition:</th><td>-The web interface and backend server must be active</td></tr>
@@ -123,7 +123,7 @@ The user will have the ability to access the graphical user interface and upload
 
 ### 1.2.5 <UC.005> Delete files
 <table>
-<tr><th>Related Business Process:</th><td>&lt;BP.002 &gt;: Manage saved files</td></tr>
+<tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: Manage saved files</td></tr>
 <tr><th>Use Cases Objective:</th><td>User wants to delete a saved file</td></tr>
 <tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
 <tr><th>Precondition:</th><td>-The web interface and backend server must be active</td></tr>
@@ -137,7 +137,12 @@ The user will have the ability to access the graphical user interface and upload
 # 2. Product Requirements
 The following functionalities shall be supported by the system.
 
-### 2.1 /LF10/Upload files
+### 2.1 /LF10/Graphical User Interface
+The user is able to interact with the system via a graphical user interface in form of a web-interface based on Angular. It shall provide the user with information about the saved files and the ability to edit, delete, download or upload files with the GUI.
+
+![GUI](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/graphical-user-interface.png "GUI")
+
+### 2.2 /LF20/Upload files
 The user should have the ability to upload files that are saved locally on the computer of the user with the help of a browser and the graphical user interface. The system should be able to detect if the chosen file is an .aml file and only allow to upload AML files. If the selected file is an .aml file, the file should be uploaded to the server and otherwise the user should see an error message.
 <table><tr><th>Input field</th>
 <th>Value Range&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  </th>
@@ -148,7 +153,7 @@ The user should have the ability to upload files that are saved locally on the c
 
 ![Upload button](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/upload-button.png "Upload button")
 
-### 2.2 /LF20/Conversion from XML to JSON
+### 2.3 /LF30/Conversion from XML to JSON
 When the file upload was successful and is now temporarily saved on the server, the system should convert the file to a JSON format, so it can be saved in a MongoDB database. The file should be converted by writing one JSON object with the file content as a string. If this was successful the user sees a success message that the file was saved. When an error occurs during the conversion process, the user is shown an error.
 <table><tr><th>Input field</th>
 <th>Value Range&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </th>
@@ -157,7 +162,7 @@ When the file upload was successful and is now temporarily saved on the server, 
 <td>File that is temporarily saved on the server</td>
 </tr></table>
 
-### 2.3 /LF30/Download files
+### 2.4 /LF40/Download files
 Once the user has uploaded some files and the files are saved to the database, the user should also be able to download the saved files from the database. The user selects a file that he wants to download and then clicks on a download button. The saved file is then con-verted back into an AML file and the download from the server starts by beginning the download process from the browser.
 <table><tr><th>Input field</th>
 <th>Value Range&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </th>
@@ -168,7 +173,7 @@ Once the user has uploaded some files and the files are saved to the database, t
 
 ![Download button](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/download-button.png "Download button")
 
-### 2.4 /LF40/Edit files
+### 2.5 /LF50/Edit files
 The user has the ability to edit saved files in the database. He selects a file to be edited and then presses an edit button. The file is converted to text and is shown to the user in the web interface, where he can edit the file. When the user is done with editing, he can save the changes to the database by clicking on a save button. Alternatively, the user can discard the changes by clicking a close button.
 <table><tr><th>Input field</th>
 <th>Value Range&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </th>
@@ -179,7 +184,7 @@ The user has the ability to edit saved files in the database. He selects a file 
 
 ![Edit box](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/edit-field.png "Edit box")
 
-### 2.5 /LF50/Delete files
+### 2.6 /LF60/Delete files
 The user can select a file, saved in the database and then click on a delete button, to delete a saved file. When the button is clicked, a confirmation dialog is opened where the user can choose to confirm or cancel the deletion. On confirmation, the system deletes the database record and the user is shown a success message on a successful deletion.
 <table><tr><th>Input field</th>
 <th>Value Range&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </th>
@@ -190,7 +195,7 @@ The user can select a file, saved in the database and then click on a delete but
 
 ![Delete button](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/delete-button.png "Delete button")
 
-### 2.6 /LF60/Search for files
+### 2.7 /LF70/Search for files
 The user can search in the database for existing entries using the ID of the file. He can type the ID in a search field on the web page and the application searches in the database for matching entries. The entries that are found, are shown in the user interface in a list of files. He can then select each file and click on it. He also has the ability to filter elements, for ex-ample by name or upload date.
 <table><tr><th>Input field</th>
 <th>Value Range&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </th>
@@ -201,44 +206,41 @@ The user can search in the database for existing entries using the ID of the fil
 
 ![Search bar](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/search-bar.png "Search bar")
 
-### 2.7 /LF70/List all files
+### 2.8 /LF80/List all files
 The software shall be able to provide the user with the ability to list all files that are saved in the database. In the web-interface, all the entries are listed in boxes with buttons on them, which provides access to the functions listed above. When there are too many entries avail-able for one page, the system provides a pagination system, which allows a more user-friendly listing of the files.
 
 ![List of files](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/list-of-files.png "List of files")
 
-### 2.8 /LF80/Graphical User Interface
-The user is able to interact with the system via a graphical user interface in form of a web-interface based on Angular. It shall provide the user with information about the saved files and the ability to edit, delete, download or upload files with the GUI.
+### 2.9 /LF90/About Page
+The user has the ability to click on the about page to see how the page works and more in-formation on the development. On the page he can also see the imprint where he can find more information about the creators. On the about page the web-interface is explained so that the user has a guide when he does not know how a function works.
 
-![GUI](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/graphical-user-interface.png "GUI")
-
-### 2.9 /LF90/Database
+### 2.10 /LF100/Database
 When a file is uploaded to the server it is converted from an AML format to a JSON format so that it can be saved in the MongoDB database. In the database all the files are stored in an efficient way. The content of the files is saved as a string and then converted into one JSON object, so that each file has their own database entry, with the JSON object as the con-tent.
 
-### 2.10 /LF100/Backend
+### 2.11 /LF110/REST API
 The system should support an interface which supports the communication between the frontend and the database. This is achieved with the help of the backend based on NodeJS and ExpressJS. Here the necessary requests are defined and the connection to the database is established. The GUI sends requests to the backend where they are processed. For exam-ple, when the user uploads a file, he does this with the help of the GUI. The uploaded file is then sent to the backend where it is converted and stored in the database.
+
+![REST API](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/rest-api.png "API")
 
 # 3. Product Data
 This section describes the various data the application uses.
 
-### 3.1 /LD10/User
-The user provides the web-interface with events, for the application to react. He can trigger events by clicking on buttons or other parts of the web page. He can also type new content in a textbox in the editing process.
+### 3.1 /LD10/AML files
+The data used in this application is based on the AML files the user uploads. These files are in the AML format which is based on XML. The files that the user wants to upload have to be in the AML format and the file has to have the extension .aml. 
 
-### 3.2 /LD20/Graphical User Interface
-The GUI supplies buttons for various functions, like editing or downloading a file. The frontend responds to the user and handles all of the interaction. The GUI depends on the list of files, it receives from the backend. The files are shown in a list view in the frontend where the user can trigger events on individual files.
-
-### 3.3 /LD30/Backend
-The backend is handling all the request that are send from the frontend. It receives the data from the GUI and processes it. For example, an uploaded file needs to be converted into a JSON format which is done by the backend. The backend also establishes a connection to the database, where it can access all entries and create, read, upload and delete saved entries.
+### 3.2 /LD20/JSON objects
+The uploaded AML file has to be saved in a MongoDB database which is based on JSON. This is why the AML files have to be converted into JSON by writing the content of the file into one string which is saved as one JSON object. In the database, the entries are all JSON ob-jects with one object, the string with the content of the AML files.
 
 # 4. Non-Functional Requirements
 This section describes the already known non-functional requirements for the product.
 
-### 4.1 /NF10/Graphical User Interface
+### 4.1 /NF10/Usability
 The system shall support a graphical user interface, which is intuitive, easy to use and acces-sible from a web-browser.
 
-### 4.2 /NF20/Backend
+### 4.2 /NF20/Expandability
 The system shall support a communication between frontend and the database, which should be developed in a modular way, to be easily expandable in the future.
 
-### 4.3 /NF30/Database
+### 4.3 /NF30/Data Integrity
 The system should be able to save valid XML data in the database, while data integrity is provided.
 
 ### 4.4 /NF40/Availability
