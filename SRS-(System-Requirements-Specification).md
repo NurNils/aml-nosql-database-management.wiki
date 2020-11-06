@@ -1,8 +1,16 @@
 # Contents
 * [Changelog](#changelog)
 * [1. Introduction](#1-Introduction)
-    * [1.2 Product Environment](#11-product-environment)
-
+    * [1.1 Product Environment](#11-product-environment)
+    * [1.2 Use Cases](#12-use-cases)
+        * [1.2.1 Upload AML files](#121-upload-aml-files)
+        * [1.2.2 Search for existing files](#122-search-for-existing-files)
+        * [1.2.3 Download files](#123-download-files)
+        * [1.2.4 Edit files](#124-edit-files)
+        * [1.2.5 Delete files](#125-delete-files)
+* [2. Product Requirements](#2-product-requirements)
+    * [2.1 /LF10/Upload files](#21-product-environment)
+    * [2.2 Use Cases](#12-use-cases)
 # Changelog
 | Version  | Date          | Author         | Comment                    |
 | -------- |---------------|----------------|----------------------------|
