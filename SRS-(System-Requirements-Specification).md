@@ -1,3 +1,6 @@
+# Contents
+[Changelog](#changelog)
+
 # Changelog
 | Version  | Date          | Author         | Comment                    |
 | -------- |---------------|----------------|----------------------------|
