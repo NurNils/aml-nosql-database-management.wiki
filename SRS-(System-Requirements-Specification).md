@@ -94,4 +94,4 @@ The system should run without any downtimes and be accessible from any location 
 The system should run on any operating system with a web browser installed.
 
 # References
-[1] [http://angular.io]
+[1] [http://angular.io](http://angular.io)
