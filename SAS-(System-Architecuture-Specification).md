@@ -58,7 +58,7 @@ There also should be a tool with a graphical user interface, which uses a REST A
 | **Angular** | Angular is a TypeScript based front-end framework which is published as open source software |
 | **ExpressJS** | ExpressJS is the most popular Node web framework and is the underlying li-brary for several other popular Node web frameworks. It provides many mechanisms. |
 | **GUI** | Graphical User Interface |
-| **JSend** | Type of the response returned by the API |
+| **JSend** | JSend is a specification for a simple, no-frills, JSON based format for application-level communication. |
 | **MongoDB** | MongoDB is a document-oriented NoSQL database used for high volume data storage. |
 | **ngx-translate** | Internationalization (i18n) library for Angular |
 | **NodeJS** | NodeJS is a JavaScript free and open source cross-platform for server-side programming that allows users to build network applications quickly. |
