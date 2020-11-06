@@ -164,8 +164,8 @@ This submodule contains the functionality to get all AML files or one AML file b
 | **System requirements covered:** | /LF30/, /LF60/ |
 | **Service:** | <ul><li>GET request to get all stored AML files</li><li>GET request to get a stored AML file by ID</li></ul> |
 | **Interfaces:** | <ul><li>Response as JSend</li></ul> |
-| **Endpoint:** | <ul><li>GET: /file - GET: /file/:ID</li></ul> |
-| **External Data:** | - Input ID as parameter (not necessary) - Output JSend |
+| **Endpoint:** | <ul><li>GET: /file</li><li>GET: /file/:ID</li></ul> |
+| **External Data:** | <ul><li>Input ID as parameter (not necessary)</li><li>Output JSend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
 ## 5.4. <SUBMOD.001.003>: Edit AML File 
@@ -205,7 +205,7 @@ This module is about the storage. The uploaded AML file needs to be saved in a M
 | **<MOD.002>:** | Database |
 | **System requirements covered:** | /LF90/ |
 | **Service:** | <ul><li>Handle storage - Sort and filter documents</li><li>Save files in a specified schema</li></ul> |
-| **Interfaces:** |  |
+| **Interfaces:** | - |
 | **Endpoint:** | <ul><li>DELETE: /file/:ID</li></ul> |
 | **External Data:** | <ul><li>Output document from MongoDB which needs to be handled in the backend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/BACKEND |
@@ -218,7 +218,7 @@ This module specifies and implements the graphical user interface and manages al
 |---|---|
 | **<MOD.003>:** | Graphical User Interface |
 | **System requirements covered:** | /LF80/ |
-| **Service:** | - Display a graphical user interface to the user - Handle user input - Handle all possible outputs, including any kind of occurring exceptions and the handle of JSend and HTTP requests |
+| **Service:** | <ul><li>Display a graphical user interface to the user</li><li>Handle user input</li><li>Handle all possible outputs, including any kind of occurring exceptions and the handle of JSend and HTTP requests</li></ul> |
 | **Interfaces:** | <ul><li>User input</li><li>Well-defined graphical interface</li><li>Paging for stored AML files</li><li>Filtering for stored AML files</li></ul> |
 | **External Data:** | <ul><li>REST API JSend Output</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND |
