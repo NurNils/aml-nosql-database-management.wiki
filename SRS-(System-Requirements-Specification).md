@@ -9,24 +9,24 @@
         * [1.2.4 Edit files](#124-uc004-edit-files)
         * [1.2.5 Delete files](#125-uc005-delete-files)
 * [2. Product Requirements](#2-product-requirements)
-    * [2.1 /LF10/Upload files](#21-lf10upload-files)
-    * [2.2 /LF20/Conversion from XML to JSON](#22-lf20conversion-from-xml-to-json)
-    * [2.3 /LF30/Download files](#23-lf30download-files)
-    * [2.4 /LF40/Edit files](#24-lf40edit-files)
-    * [2.5 /LF50/Delete files](#25-lf50delete-files)
-    * [2.6 /LF60/Search for files](#26-lf60search-for-files)
-    * [2.7 /LF70/List all files](#27-lf70list-all-files)
-    * [2.8 /LF80/Graphical User Interface](#28-lf80graphical-user-interface)
-    * [2.9 /LF90/Database](#29-lf90database)
-    * [2.10 /LF100/Backend](#210-lf100backend)
+    * [2.1 /LF10/Graphical User Interface](#21-lf10graphical-user-interface)
+    * [2.2 /LF20/Upload files](#22-lf20upload-files)
+    * [2.3 /LF30/Conversion from XML to JSON](#23-lf30conversion-from-xml-to-json)
+    * [2.4 /LF40/Search for files](#24-lf40search-for-files)
+    * [2.5 /LF50/Download files](#25-lf50download-files)
+    * [2.6 /LF60/Edit files](#26-lf60edit-files)
+    * [2.7 /LF70/Delete files](#27-lf70delete-files)
+    * [2.8 /LF80/List all files](#28-lf80list-all-files)
+    * [2.9 /LF90/About Page](#29-lf90list-all-files)
+    * [2.10 /LF100/Database](#210-lf100database)
+    * [2.11 /LF110/REST API](#211-lf110backend)
 * [3. Product Data](#3-product-data)
-    * [3.1 User](#31-user)
-    * [3.2 Graphical User Interface](#32-graphical-user-interface)
-    * [3.3 Backend](#33-backend)
+    * [3.1 AML files](#31-aml-files)
+    * [3.2 JSON objects](#32-json-objects)
 * [4. Product Data](#4-product-data)
-    * [4.1 /NF10/Graphical User Interface](#41-nf10graphical-user-interface)
-    * [4.2 /NF20/Backend](#42-nf20backend)
-    * [4.3 /NF30/Database](#43-nf30database)
+    * [4.1 /NF10/Usability](#41-nf10usability)
+    * [4.2 /NF20/Expandability](#42-nf20expandability)
+    * [4.3 /NF30/Data Integrity](#43-nf30data-integrity)
     * [4.4 /NF40/Availability](#44-nf40availability)
     * [4.5 /NF50/System Environment](#45-nf50system-environment)
 * [References](#references)
@@ -162,7 +162,18 @@ When the file upload was successful and is now temporarily saved on the server, 
 <td>File that is temporarily saved on the server</td>
 </tr></table>
 
-### 2.4 /LF40/Download files
+### 2.4 /LF70/Search for files
+The user can search in the database for existing entries using the ID of the file. He can type the ID in a search field on the web page and the application searches in the database for matching entries. The entries that are found, are shown in the user interface in a list of files. He can then select each file and click on it. He also has the ability to filter elements, for ex-ample by name or upload date.
+<table><tr><th>Input field</th>
+<th>Value Range&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </th>
+</tr><tr>
+<td>Search term</td>
+<td>The searched term, used to filter the entries</td>
+</tr></table>
+
+![Search bar](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/search-bar.png "Search bar")
+
+### 2.5 /LF40/Download files
 Once the user has uploaded some files and the files are saved to the database, the user should also be able to download the saved files from the database. The user selects a file that he wants to download and then clicks on a download button. The saved file is then con-verted back into an AML file and the download from the server starts by beginning the download process from the browser.
 <table><tr><th>Input field</th>
 <th>Value Range&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </th>
@@ -173,7 +184,7 @@ Once the user has uploaded some files and the files are saved to the database, t
 
 ![Download button](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/download-button.png "Download button")
 
-### 2.5 /LF50/Edit files
+### 2.6 /LF50/Edit files
 The user has the ability to edit saved files in the database. He selects a file to be edited and then presses an edit button. The file is converted to text and is shown to the user in the web interface, where he can edit the file. When the user is done with editing, he can save the changes to the database by clicking on a save button. Alternatively, the user can discard the changes by clicking a close button.
 <table><tr><th>Input field</th>
 <th>Value Range&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </th>
@@ -184,7 +195,7 @@ The user has the ability to edit saved files in the database. He selects a file 
 
 ![Edit box](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/edit-field.png "Edit box")
 
-### 2.6 /LF60/Delete files
+### 2.7 /LF60/Delete files
 The user can select a file, saved in the database and then click on a delete button, to delete a saved file. When the button is clicked, a confirmation dialog is opened where the user can choose to confirm or cancel the deletion. On confirmation, the system deletes the database record and the user is shown a success message on a successful deletion.
 <table><tr><th>Input field</th>
 <th>Value Range&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </th>
@@ -194,17 +205,6 @@ The user can select a file, saved in the database and then click on a delete but
 </tr></table>
 
 ![Delete button](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/delete-button.png "Delete button")
-
-### 2.7 /LF70/Search for files
-The user can search in the database for existing entries using the ID of the file. He can type the ID in a search field on the web page and the application searches in the database for matching entries. The entries that are found, are shown in the user interface in a list of files. He can then select each file and click on it. He also has the ability to filter elements, for ex-ample by name or upload date.
-<table><tr><th>Input field</th>
-<th>Value Range&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </th>
-</tr><tr>
-<td>Search term</td>
-<td>The searched term, used to filter the entries</td>
-</tr></table>
-
-![Search bar](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/search-bar.png "Search bar")
 
 ### 2.8 /LF80/List all files
 The software shall be able to provide the user with the ability to list all files that are saved in the database. In the web-interface, all the entries are listed in boxes with buttons on them, which provides access to the functions listed above. When there are too many entries avail-able for one page, the system provides a pagination system, which allows a more user-friendly listing of the files.
