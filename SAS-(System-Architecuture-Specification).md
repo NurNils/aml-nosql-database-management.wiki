@@ -1,3 +1,49 @@
+# Contents
+* [Changelog](#changelog)
+* [1. Introduction](#1-Introduction)
+    * [1.1. Glossar](#11-glossar)
+* [2. System Overview](#2-system-overview)
+    * [2.1. System Environment](#21-system-environment)
+    * [2.2. Software Environment](#22-software-environment)
+    * [2.3. Quality Goals](#23-quality-goals)
+        * [2.3.1. Usability](#231-usability)
+        * [2.3.2. Maintainability](#232-maintainability)
+        * [2.3.3. Portability](#233-portability)
+* [3. Architectural Concept](#3-architectural-concept)
+    * [3.1 Architectural Model](#31-architectural-model)
+    * [3.2 Component Diagram](#32-component-diagram)
+* [4. Systemdesign](#4-systemdesign)
+* [5. Subsystemspecification](#5-subsystemspecification)
+    * [5.1 <MOD.001>: REST API (Backend)](#51-mod001)
+    * [5.2 <SUBMOD.001.001>: Upload AML File](#52-architectural)
+    * [5.3 <SUBMOD.001.002>: Get AML File](#53-architectural)
+    * [5.4 <SUBMOD.001.003>: Edit AML File](#54-architectural)
+    * [5.5 <SUBMOD.001.004>: Delete AML File](#55-architectural)
+    * [5.6 <MOD.002>: Database](#56-architectural)
+    * [5.7 <MOD.003>: Graphical User Interface (Frontend)](#57-architectural)
+    * [5.8 <SUBMOD.003.001>: Paging](#58-architectural)
+* [6. Technical Concepts](#6-technical-concepts)
+    * [6.1 Persistence](#61-persistence)
+    * [6.2 User Interface](#62-user-interface)
+    * [6.3 Ergonomics](#63-ergonomics)
+    * [6.4 Communication with other IT-Systems](#64-communication-with-other-it-systems)
+    * [6.5 Deployment](#65-deployment)
+    * [6.6 Data Validation](#66-data-validation)
+    * [6.7 Exception Handling](#67-exception-handling)
+    * [6.8 Internationalisation](#68-internationalisation)
+    * [6.9 Testability](#69-testability)
+    * [6.10 Availability](#610-availability)
+* [7. Figures](#7-figures)
+
+# Changelog
+| Version  | Date          | Author         | Comment                    |
+| -------- |---------------|----------------|----------------------------|
+| 0.1      | 24.10.2020    | Nils-Christopher Wiesenauer | created                    |
+| 0.2      | 26.10.2020    | Nils-Christopher Wiesenauer | added headings and table of contents |
+| 0.3      | 30.10.2020    | Nils-Christopher Wiesenauer | finished system overview, architectural concept and systemdesign |
+| 0.4      | 31.10.2020    | Nils-Christopher Wiesenauer | added subsystemspecification |
+| 0.5      | 01.11.2020    | Nils-Christopher Wiesenauer | finished technical concepts |
+
 # 1. Introduction
 
 The goal of this project is to develop a software that supports the conversion from an AML file to JSON stored in a database. The main part of this software should be the handle of such a storage in a database. 
