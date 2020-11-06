@@ -66,6 +66,8 @@ MongoDB is a document-oriented NoSQL database used for high volume data storage.
 This project will be implemented with a graphical user interface. 
 The user will have the ability to access the graphical user interface and upload Automa-tionML files in XML format, which will be saved into a database. He can then download, edit and delete the entries through the web-page. The user can also search for a saved file based on the ID.
 
+![Use Case Overview Diagram](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/use-case-overview-diagram.png "Use Case Overview Diagram")
+
 ### 1.2.1 <UC.001> Upload AML files
 <table>
 <tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: File upload</td></tr>
@@ -78,6 +80,8 @@ The user will have the ability to access the graphical user interface and upload
 <tr><th>Triggering Event:</th><td>Opening the web interface in the browser, click-ing on the upload button and then selecting a local AML file.</td></tr>
 </table>
 
+![Upload AML files](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/upload-aml-files.png "Upload AML files")
+
 ### 1.2.2 <UC.002> Search for existing files
 <table>
 <tr><th>Related Business Process:</th><td>&lt;BP.003 &gt;: Search function</td></tr>
@@ -88,6 +92,8 @@ The user will have the ability to access the graphical user interface and upload
 <tr><th>Involved roles:</th><td>User and AML Database web interface</td></tr>
 <tr><th>Triggering Event:</th><td>Opening the web interface in the browser, typing in the search input field and pressing enter, to confirm to input</td></tr>
 </table>
+
+![Search for existing files](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/search-for-existing-files.png "Search for existing files")
 
 ### 1.2.3 <UC.003> Download files
 <table>
@@ -100,6 +106,8 @@ The user will have the ability to access the graphical user interface and upload
 <tr><th>Triggering Event:</th><td>Opening the web interface in the browser and clicking on the download button on one of the listed files</td></tr>
 </table>
 
+![Download files](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/download-files.png "Download files")
+
 ### 1.2.4 <UC.004> Edit files
 <table>
 <tr><th>Related Business Process:</th><td>&lt;BP.002 &gt;: Manage saved files</td></tr>
@@ -111,6 +119,8 @@ The user will have the ability to access the graphical user interface and upload
 <tr><th>Triggering Event:</th><td>Opening the web interface in the browser and clicking on the edit button on one of the listed files</td></tr>
 </table>
 
+![Edit files](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/edit-files.png "Edit files")
+
 ### 1.2.5 <UC.005> Delete files
 <table>
 <tr><th>Related Business Process:</th><td>&lt;BP.002 &gt;: Manage saved files</td></tr>
@@ -121,6 +131,8 @@ The user will have the ability to access the graphical user interface and upload
 <tr><th>Involved roles:</th><td>User and AML Database web interface</td></tr>
 <tr><th>Triggering Event:</th><td>Opening the web interface in the browser and clicking on the delete button on one of the listed files</td></tr>
 </table>
+
+![Delete files](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/delete-files.png "Delete files")
 
 # 2. Product Requirements
 The following functionalities shall be supported by the system.
