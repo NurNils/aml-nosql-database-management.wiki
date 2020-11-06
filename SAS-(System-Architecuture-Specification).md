@@ -135,9 +135,9 @@ This REST API is the most important module because it contains the logic for con
 |---|---|
 | **<MOD.001>** | REST API (Backend) |
 | **System requirements covered:** | /LF100/ |
-| **Service:** | - Providing a REST API with CRUD - Connection with authorization to the MongoDB database |
-| **Interfaces:** | - POST request to upload the AML file with the conversion to JSON and to store it in the database - GET request to get all stored AML files - GET request to get a stored AML file by ID - PUT request to update/edit a stored AML file - DELETE request to delete a stored AML file |
-| **External Data:** | - Input data from the GUI - Output JSend (response) |
+| **Service:** | <ul><li>Providing a REST API with CRUD - Connection with authorization to the MongoDB database</li></ul> |
+| **Interfaces:** | <ul><li>POST request to upload the AML file with the conversion to JSON and to store it in the database</li><li>GET request to get all stored AML files</li><li>GET request to get a stored AML file by ID - PUT request to update/edit a stored AML file</li><li>DELETE request to delete a stored AML file</li></ul> |
+| **External Data:** | <ul><li>Input data from the GUI - Output JSend (response)</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/BACKEND |
 
 ## 5.2. <SUBMOD.001.001>: Upload AML File
@@ -148,10 +148,10 @@ This submodule performs the conversion and storage of an AML file. It takes the 
 |---|---|
 | **<SUBMOD.001.001>** | Conversion from AML to JSON logic |
 | **System requirements covered:** | /LF10/, /LF20/ |
-| **Service:** | - POST request to upload the AML file with the conversion logic to JSON and to store it in the database |
-| **Interfaces:** | - Response as JSend |
-| **Endpoint:** | - POST: /file |
-| **External Data:** | - Input data from the GUI - Output JSend |
+| **Service:** | <ul><li>POST request to upload the AML file with the conversion logic to JSON and to store it in the database</li></ul> |
+| **Interfaces:** | <ul><li>Response as JSend</li></ul> |
+| **Endpoint:** | <ul><li>POST: /file</li></ul> |
+| **External Data:** | <ul><li>Input data from the GUI</li><li>Output JSend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
 ## 5.3. <SUBMOD.001.002>: Get AML File 
@@ -162,9 +162,9 @@ This submodule contains the functionality to get all AML files or one AML file b
 |---|---|
 | **<SUBMOD.001.002>:** | Get AML File based on ID or get all stored AML files |
 | **System requirements covered:** | /LF30/, /LF60/ |
-| **Service:** | - GET request to get all stored AML files - GET request to get a stored AML file by ID |
-| **Interfaces:** | - Response as JSend |
-| **Endpoint:** | - GET: /file - GET: /file/:ID |
+| **Service:** | <ul><li>GET request to get all stored AML files</li><li>GET request to get a stored AML file by ID</li></ul> |
+| **Interfaces:** | <ul><li>Response as JSend</li></ul> |
+| **Endpoint:** | <ul><li>GET: /file - GET: /file/:ID</li></ul> |
 | **External Data:** | - Input ID as parameter (not necessary) - Output JSend |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
@@ -176,10 +176,10 @@ This submodule allows to edit an existing AML file.
 |---|---|
 | **<SUBMOD.001.003>:** | Edit AML File |
 | **System requirements covered:** | /LF40/ |
-| **Service:** | - PUT request to update/edit a stored AML file |
-| **Interfaces:** | - Response as JSend |
-| **Endpoint:** | - PUT: /file/:ID |
-| **External Data:** | - Input Request body with updated data and ID as parameter - Output JSend |
+| **Service:** | <ul><li>PUT request to update/edit a stored AML file</li></ul> |
+| **Interfaces:** | <ul><li>Response as JSend</li></ul> |
+| **Endpoint:** | <ul><li>PUT: /file/:ID</li></ul> |
+| **External Data:** | <ul><li>Input Request body with updated data and ID as parameter</li><li>Output JSend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
 ## 5.5. <SUBMOD.001.004>: Delete AML File 
@@ -190,10 +190,10 @@ The functionality to delete an existing AML file in the database is contained in
 |---|---|
 | **<SUBMOD.001.004>:** | Delete AML File |
 | **System requirements covered:** | /LF50/ |
-| **Service:** | - DELETE request to delete a stored AML file |
-| **Interfaces:** | - Response as JSend |
-| **Endpoint:** | - DELETE: /file/:ID |
-| **External Data:** | - Input ID as parameter - Output JSend |
+| **Service:** | <ul><li>DELETE request to delete a stored AML file</li></ul> |
+| **Interfaces:** | <ul><li>Response as JSend</li></ul> |
+| **Endpoint:** | <ul><li>DELETE: /file/:ID</li></ul> |
+| **External Data:** | <ul><li>Input ID as parameter</li><li>Output JSend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
 ## 5.6.	<MOD.002>: Database
@@ -204,10 +204,10 @@ This module is about the storage. The uploaded AML file needs to be saved in a M
 |---|---|
 | **<MOD.002>:** | Database |
 | **System requirements covered:** | /LF90/ |
-| **Service:** | - Handle storage - Sort and filter documents - Save files in a specified schema |
-| **Interfaces:** | - |
-| **Endpoint:** | - DELETE: /file/:ID |
-| **External Data:** | - Output document from MongoDB which needs to be han-dled in the backend |
+| **Service:** | <ul><li>Handle storage - Sort and filter documents</li><li>Save files in a specified schema</li></ul> |
+| **Interfaces:** |  |
+| **Endpoint:** | <ul><li>DELETE: /file/:ID</li></ul> |
+| **External Data:** | <ul><li>Output document from MongoDB which needs to be handled in the backend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/BACKEND |
 
 ## 5.7. <MOD.003>: Graphical User Interface (Frontend)
@@ -219,8 +219,8 @@ This module specifies and implements the graphical user interface and manages al
 | **<MOD.003>:** | Graphical User Interface |
 | **System requirements covered:** | /LF80/ |
 | **Service:** | - Display a graphical user interface to the user - Handle user input - Handle all possible outputs, including any kind of occurring exceptions and the handle of JSend and HTTP requests |
-| **Interfaces:** | - User input - Well-defined graphical interface - Paging for stored AML files - Filtering for stored AML files |
-| **External Data:** | - REST API JSend Output |
+| **Interfaces:** | <ul><li>User input</li><li>Well-defined graphical interface</li><li>Paging for stored AML files</li><li>Filtering for stored AML files</li></ul> |
+| **External Data:** | <ul><li>REST API JSend Output</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND |
 
 ## 5.8. <SUBMOD.003.001>: Filtering
@@ -231,9 +231,9 @@ This submodule contains the filtering frontend-side.
 |---|---|
 | **<SUBMOD.003.001>:** | Filtering of existing AML files |
 | **System requirements covered:** | /LF60/ |
-| **Service:** | - Filter the list of the table |
-| **Interfaces:** | - Filter input to search frontend-side for existing AML files base on ID |
-| **External Data:** | - Loaded AML files |
+| **Service:** | <ul><li>Filter the list of the table</li></ul> |
+| **Interfaces:** | <ul><li>Filter input to search frontend-side for existing AML files base on ID</li></ul> |
+| **External Data:** | <ul><li>Loaded AML files</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND/aml-database-management/src/app/pages/general/home |
 
 ## 5.9. <SUBMOD.003.002>: Paging 
@@ -244,9 +244,9 @@ This submodule specified the paging for the existing AML files.
 |---|---|
 | **<SUBMOD.003.002>:** | Paging |
 | **System requirements covered:** | /LF70/ |
-| **Service:** | - Define how many items should be shown on the current page |
-| **Interfaces:** | - Drop-down to select how many items should be shown per page |
-| **External Data:** | - Loaded AML files |
+| **Service:** | <ul><li>Define how many items should be shown on the current page</li></ul> |
+| **Interfaces:** | <ul><li>Drop-down to select how many items should be shown per page</li></ul> |
+| **External Data:** | <ul><li>Loaded AML files</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND/aml-database-management/src/app/pages/general/home |
 
 # 6. Technical Concepts
