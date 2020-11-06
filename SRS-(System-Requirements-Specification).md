@@ -69,7 +69,11 @@ The following functionalities shall be supported by the system.
 
 ### 2.1 /LF10/Upload files
 The user should have the ability to upload files that are saved locally on the computer of the user with the help of a browser and the graphical user interface. The system should be able to detect if the chosen file is an .aml file and only allow to upload AML files. If the selected file is an .aml file, the file should be uploaded to the server and otherwise the user should see an error message.
-<table><tr>
+<table style="width: 100%">
+<colgroup>
+       <col span="1" style="width: 15%;">
+       <col span="1" style="width: 70%;">
+    </colgroup><tr>
 <th>Input field</th>
 <th>Value Range</th>
 </tr><tr>
