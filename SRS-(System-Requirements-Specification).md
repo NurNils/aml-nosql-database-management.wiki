@@ -92,3 +92,6 @@ The system should run without any downtimes and be accessible from any location 
 
 ### 4.5 /NF50/System Environment
 The system should run on any operating system with a web browser installed.
+
+# References
+[1] [http://angular.io]
