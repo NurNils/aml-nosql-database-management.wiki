@@ -109,10 +109,12 @@ The system can be divided into three main parts.
 Firstly, the frontend GUI, where the user can upload, edit, show, and delete an AML file. Sec-ondly, the REST API handles the conversion of the AML file to JSON, CRUD functionalities and the connection to the database. Finally, the database is used to store the files.
 
 ![Architecture Model](https://elementies.com/images/aml/architectural-concept-figure.jpg)
+*Figure 1 - Architectural Model*
 
 ## 3.2. Component Diagram
 
 ![Component Diagram](https://elementies.com/images/aml/component-diagram-figure.jpg)
+*Figure 2 - Component Diagram*
 
 The main part of the whole project is the connection between all the three developed ser-vices. It is divided in frontend, backend, and database. Front- and backend can work as a stand-alone project. They communicate via HTTP requests to upload, edit, and delete an AML file.
 
@@ -127,6 +129,7 @@ Additionally, the response from back- to frontend will be in the JSend format to
 # 4. Systemdesign
 
 ![Systemdesign](https://elementies.com/images/aml/systemdesign-figure.jpg)
+*Figure 3 - Systemdesign*
 
 # 5. Subsystemspecifiation
 
@@ -145,6 +148,7 @@ This REST API is the most important module because it contains the logic for con
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/BACKEND |
 
 ![Swagger UI: Rest API Endpoints](https://elementies.com/images/aml/swaggerui-endpoints.png)
+*Figure 4 - Swagger UI: REST API Endpoints*
 
 ## 5.2. <SUBMOD.001.001>: Get AML Files
 
@@ -161,6 +165,7 @@ This submodule contains the functionality to get all AML files or one AML file b
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
 ![Swagger UI: GET /file](https://elementies.com/images/aml/swaggerui-get-files.png)
+*Figure 5 - Swagger UI: GET /file*
 
 ## 5.3. <SUBMOD.001.002>: Upload AML File
 
@@ -177,6 +182,7 @@ This submodule performs the conversion and storage of an AML file. It takes the 
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
 ![Swagger UI: POST /file](https://elementies.com/images/aml/swaggerui-post-file.png)
+*Figure 6 - Swagger UI: POST /file*
 
 ## 5.4. <SUBMOD.001.003>: Get AML File by ID
 
@@ -193,6 +199,7 @@ This submodule contains the functionality to get all AML files or one AML file b
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
 ![Swagger UI: GET /file/{id}](https://elementies.com/images/aml/swaggerui-get-file-id.png)
+*Figure 7 - Swagger UI: GET /file/{id}*
 
 ## 5.5. <SUBMOD.001.004>: Edit AML File
 
@@ -209,6 +216,7 @@ This submodule allows to edit an existing AML file.
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
 ![Swagger UI: PUT /file/{id}](https://elementies.com/images/aml/swaggerui-put-file.png)
+*Figure 8 - Swagger UI: PUT /file/{id}*
 
 ## 5.6. <SUBMOD.001.005>: Delete AML File 
 
@@ -225,6 +233,7 @@ The functionality to delete an existing AML file in the database is contained in
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
 ![Swagger UI: DELETE /file/{id}](https://elementies.com/images/aml/swaggerui-delete-file.png)
+*Figure 9 - Swagger UI: DELETE /file/{id}*
 
 ## 5.7.	<MOD.002>: Database
 
@@ -240,6 +249,7 @@ This module is about the storage. The uploaded AML file needs to be saved in a M
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/BACKEND |
 
 ![Database File Schema](https://elementies.com/images/aml/database-file-schema.png)
+*Figure 10 - Database File Schema*
 
 ## 5.8. <MOD.003>: Graphical User Interface (Frontend)
 
@@ -255,6 +265,7 @@ This module specifies and implements the graphical user interface and manages al
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND |
 
 ![GUI Overview](https://elementies.com/images/aml/gui-overview.png)
+*Figure 11 - GUI Overview*
 
 ## 5.9. <SUBMOD.003.001>: Filtering
 
@@ -270,6 +281,7 @@ This submodule contains the filtering frontend-side.
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND/aml-database-management/src/app/pages/general/home |
 
 ![GUI Filtering](https://elementies.com/images/aml/gui-filtering.jpg)
+*Figure 12 - GUI Filtering*
 
 ## 5.10. <SUBMOD.003.002>: Paging 
 
@@ -285,6 +297,7 @@ This submodule specified the paging for the existing AML files.
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND/aml-database-management/src/app/pages/general/home |
 
 ![GUI Filtering](https://elementies.com/images/aml/gui-paging.jpg)
+*Figure 13 - GUI Paging*
 
 # 6. Technical Concepts
 
@@ -328,3 +341,19 @@ The software is composed of different modules. These modules are tested separate
 ## 6.10. Availability
 
 The program and code can be cloned via GitHub.
+
+# 7. Figures
+* [Figure 1 - Architectural Model](#1-Introduction)
+* [Figure 2 - Component Diagram](#1-Introduction)
+* [Figure 3 - Systemdesign](#1-Introduction)
+* [Figure 4 - Swagger UI: REST API Endpoints](#1-Introduction)
+* [Figure 5 - Swagger UI: GET /file](#1-Introduction)
+* [Figure 6 - Swagger UI: POST /file](#1-Introduction)
+* [Figure 7 - Swagger UI: GET /file/{id}](#1-Introduction)
+* [Figure 8 - Swagger UI: PUT /file/{id}](#1-Introduction)
+* [Figure 9 - Swagger UI: DELETE /file/{id}](#1-Introduction)
+* [Figure 10 - Database File Schema](#1-Introduction)
+* [Figure 11 - GUI Overview](#1-Introduction)
+* [Figure 12 - GUI Filtering](#1-Introduction)
+* [Figure 13 - GUI Paging](#1-Introduction)
+
