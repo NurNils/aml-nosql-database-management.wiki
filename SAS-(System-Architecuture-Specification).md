@@ -108,14 +108,21 @@ The system will be based on the MEAN (MongoDB, Express.js, Angular, Node.js)-Sta
 The system can be divided into three main parts. 
 Firstly, the frontend GUI, where the user can upload, edit, show, and delete an AML file. Sec-ondly, the REST API handles the conversion of the AML file to JSON, CRUD functionalities and the connection to the database. Finally, the database is used to store the files.
 
-![Architecture Model](https://elementies.com/images/aml/architectural-concept-figure.jpg)
-*Figure 1 - Architectural Model*
+<figure>
+  <img width="700" alt="Architecture Model" src="https://elementies.com/images/aml/architectural-concept-figure.jpg">
+  <br>
+  <figcaption><i>Figure 1 - Architectural Model</i></figcaption>
+</figure>
 
 ## 3.2. Component Diagram
 
-![Component Diagram](https://elementies.com/images/aml/component-diagram-figure.jpg)
-*Figure 2 - Component Diagram*
+<figure>
+  <img width="700" alt="Component Diagram" src="https://elementies.com/images/aml/component-diagram-figure.jpg">
+  <br>
+  <figcaption><i>Figure 2 - Component Diagram</i></figcaption>
+</figure>
 
+<br><br>
 The main part of the whole project is the connection between all the three developed ser-vices. It is divided in frontend, backend, and database. Front- and backend can work as a stand-alone project. They communicate via HTTP requests to upload, edit, and delete an AML file.
 
 The backend contains CRUD functionalities for the stored AML files. Only the backend is authorized to store, get, and update data in the defined table in the database. 
@@ -128,8 +135,11 @@ Additionally, the response from back- to frontend will be in the JSend format to
 
 # 4. Systemdesign
 
-![Systemdesign](https://elementies.com/images/aml/systemdesign-figure.jpg)
-*Figure 3 - Systemdesign*
+<figure>
+  <img width="700" alt="Systemdesign" src="https://elementies.com/images/aml/systemdesign-figure.jpg">
+  <br>
+  <figcaption><i>Figure 3 - Systemdesign</i></figcaption>
+</figure>
 
 # 5. Subsystemspecifiation
 
@@ -147,8 +157,12 @@ This REST API is the most important module because it contains the logic for con
 | **Endpoints:** | <ul><li>**GET /file** - Get all existing files</li><li>**POST /file** - Add a new file</li><li>**GET /file/{id}** - Finds file by id</li><li>**PUT /file/{id}** - Update an existing file</li><li>**DELETE /file/{id}** - Delete an existing file</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/BACKEND |
 
-![Swagger UI: Rest API Endpoints](https://elementies.com/images/aml/swaggerui-endpoints.png)
-*Figure 4 - Swagger UI: REST API Endpoints*
+<figure>
+  <img width="900" alt="Swagger UI: Rest API Endpoints" src="https://elementies.com/images/aml/swaggerui-endpoints.png">
+  <br>
+  <figcaption><i>Figure 4 - Swagger UI: REST API Endpoints</i></figcaption>
+</figure>
+
 
 ## 5.2. <SUBMOD.001.001>: Get AML Files
 
