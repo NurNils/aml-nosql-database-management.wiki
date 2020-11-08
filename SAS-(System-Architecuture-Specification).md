@@ -14,14 +14,16 @@
     * [3.2 Component Diagram](#32-component-diagram)
 * [4. Systemdesign](#4-systemdesign)
 * [5. Subsystemspecification](#5-subsystemspecification)
-    * [5.1 <MOD.001>: REST API (Backend)](#51-mod001)
-    * [5.2 <SUBMOD.001.001>: Upload AML File](#52-architectural)
-    * [5.3 <SUBMOD.001.002>: Get AML File](#53-architectural)
-    * [5.4 <SUBMOD.001.003>: Edit AML File](#54-architectural)
-    * [5.5 <SUBMOD.001.004>: Delete AML File](#55-architectural)
-    * [5.6 <MOD.002>: Database](#56-architectural)
-    * [5.7 <MOD.003>: Graphical User Interface (Frontend)](#57-architectural)
-    * [5.8 <SUBMOD.003.001>: Paging](#58-architectural)
+    * [5.1 <MOD.001>: REST API (Backend)](#51-rest-api)
+    * [5.2 <SUBMOD.001.001>: Get AML Files](#52-get-aml-files)
+    * [5.3 <SUBMOD.001.002>: Upload AML File](#53-upload-aml-files)
+    * [5.4 <SUBMOD.001.003>: Get AML File by id](#54-get-aml-file)
+    * [5.5 <SUBMOD.001.004>: Edit AML File](#54-edit-aml-file)
+    * [5.6 <SUBMOD.001.005>: Delete AML File](#55-delete-aml-file)
+    * [5.7 <MOD.002>: Database](#56-architectural)
+    * [5.8 <MOD.003>: Graphical User Interface (Frontend)](#57-graphical-user-interface)
+    * [5.9 <SUBMOD.003.001>: Filtering](#59-filtering)
+    * [5.10 <SUBMOD.003.002>: Paging](#58-paging)
 * [6. Technical Concepts](#6-technical-concepts)
     * [6.1 Persistence](#61-persistence)
     * [6.2 User Interface](#62-user-interface)
@@ -43,6 +45,7 @@
 | 0.3      | 30.10.2020    | Nils-Christopher Wiesenauer | finished system overview, architectural concept and systemdesign |
 | 0.4      | 31.10.2020    | Nils-Christopher Wiesenauer | added subsystemspecification |
 | 0.5      | 01.11.2020    | Nils-Christopher Wiesenauer | finished technical concepts |
+| 0.6      | 08.11.2020    | Nils-Christopher Wiesenauer | added figures and fixed some issues |
 
 # 1. Introduction
 
@@ -56,7 +59,7 @@ There also should be a tool with a graphical user interface, which uses a REST A
 | **API** | Application Programming Interface |
 | **AML** | Automation Markup Language is an open standard data format for storing and exchanging plant planning data. |
 | **Angular** | Angular is a TypeScript based front-end framework which is published as open source software |
-| **ExpressJS** | ExpressJS is the most popular Node web framework and is the underlying li-brary for several other popular Node web frameworks. It provides many mechanisms. |
+| **ExpressJS** | ExpressJS is the most popular Node web framework and is the underlying library for several other popular Node web frameworks. It provides many mechanisms. |
 | **GUI** | Graphical User Interface |
 | **JSend** | JSend is a specification for a simple, no-frills, JSON based format for application-level communication. |
 | **MongoDB** | MongoDB is a document-oriented NoSQL database used for high volume data storage. |
@@ -74,11 +77,11 @@ The system will work as follows: The user specifies an AML file on the web-app a
 
 There will be a way to access the API via web browser and HTTP requests. 
 Firstly, the REST API can be implemented into other projects. Other developers can use the backend for their own projects and define how the result should be used. 
-Secondly, the GUI will give the user an interface to access the database and the option to either upload an AML file or just show, edit, and delete the converted result as a JSON doc-ument. 
+Secondly, the GUI will give the user an interface to access the database and the option to either upload an AML file or just show, edit, and delete the converted result as a JSON document. 
 
 ## 2.2. Software Environment
 
-The system requires a NodeJS version 12.x to download the needed npm packages and run the system. The REST API can be implemented into any kind of frontend framework that knows how to handle HTTP requests and JSend. 
+The system requires a NodeJS version 12.x to download the needed npm packages and run the system. The REST API can be implemented into any kind of frontend framework that knows how to handle HTTP requests and JSend.
 
 ## 2.3. Quality Goals
 
@@ -86,7 +89,7 @@ The following quality goals listed below should be achieved by the following arc
 
 ### 2.3.1. Usability
 
-By offering the tool for any web browser, a high degree of user-friendliness is achieved for everybody. This means, users can work with the graphical user interface on any web browser.
+By offering the tool for any web browser, a high degree of user-friendliness is achieved for everybody. This means, users can work with the graphical user interface on any web brows-er.
 
 ### 2.3.2. Maintainability
 
@@ -105,25 +108,25 @@ The system will be based on the MEAN (MongoDB, Express.js, Angular, Node.js)-Sta
 The system can be divided into three main parts. 
 Firstly, the frontend GUI, where the user can upload, edit, show, and delete an AML file. Sec-ondly, the REST API handles the conversion of the AML file to JSON, CRUD functionalities and the connection to the database. Finally, the database is used to store the files.
 
-![Architecture Model](https://elementies.com/images/aml/product-environment-illustration.jpg)
+![Architecture Model](https://elementies.com/images/aml/architectural-concept-figure.jpg)
 
 ## 3.2. Component Diagram
 
-TODO: Add component diagram after development
+![Component Diagram](https://elementies.com/images/aml/component-diagram-figure.jpg)
 
 The main part of the whole project is the connection between all the three developed ser-vices. It is divided in frontend, backend, and database. Front- and backend can work as a stand-alone project. They communicate via HTTP requests to upload, edit, and delete an AML file.
 
-The backend contains CRUD functionalities for the stored AML files. Only the backend is au-thorized to store, get, and update data in the defined table in the database. 
+The backend contains CRUD functionalities for the stored AML files. Only the backend is authorized to store, get, and update data in the defined table in the database. 
 
-MongoDB is used as database. It is a document-oriented NoSQL database used for high vol-ume data storage. Every uploaded AML file is stored in it with a well-defined schema.
+MongoDB is used as database. It is a document-oriented NoSQL database used for high volume data storage. Every uploaded AML file is stored in it with a well-defined schema.
 
-The GUI allows the user to access the REST API with HTTP requests to interact with the data-base and to perform actions like show, edit and delete an AML file. Ngx-translate will be used for the internationalization here.
+The GUI allows the user to access the REST API with HTTP requests to interact with the database and to perform actions like show, edit and delete an AML file. Ngx-translate will be used for the internationalization here.
 
 Additionally, the response from back- to frontend will be in the JSend format to get status, status code, description as a message and the data in a better way to handle in the frontend. With an own developed api.service.ts in the frontend, these responses will be shown in a dialog with all needed information.
 
 # 4. Systemdesign
 
-TODO: Add Systemdesign
+![Systemdesign](https://elementies.com/images/aml/systemdesign-figure.jpg)
 
 # 5. Subsystemspecifiation
 
@@ -134,83 +137,111 @@ This REST API is the most important module because it contains the logic for con
 |   |   |
 |---|---|
 | **<MOD.001>** | REST API (Backend) |
-| **System requirements covered:** | /LF100/ |
-| **Service:** | <ul><li>Providing a REST API with CRUD - Connection with authorization to the MongoDB database</li></ul> |
-| **Interfaces:** | <ul><li>POST request to upload the AML file with the conversion to JSON and to store it in the database</li><li>GET request to get all stored AML files</li><li>GET request to get a stored AML file by ID - PUT request to update/edit a stored AML file</li><li>DELETE request to delete a stored AML file</li></ul> |
-| **External Data:** | <ul><li>Input data from the GUI - Output JSend (response)</li></ul> |
+| **System requirements covered:** | /LF110/ |
+| **Service:** | <ul><li>Providing a REST API with CRUD</li><li>Connection with authorization to the MongoDB database</li></ul> |
+| **Interfaces:** | <ul><li>POST request to upload the AML file with the conversion to JSON and to store it in the database</li><li>GET requests to get AML files</li><li>PUT request to update/edit a stored AML file</li><li>DELETE request to delete a stored AML file</li></ul> |
+| **External Data:** | <ul><li>Input data from the GUI</li><li>Output JSend (response)</li></ul> |
+| **Endpoints:** | <ul><li>**GET /file** - Get all existing files</li><li>**POST /file** - Add a new file</li><li>**GET /file/{id}** - Finds file by id</li><li>**PUT /file/{id}** - Update an existing file</li><li>**DELETE /file/{id}** - Delete an existing file</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/BACKEND |
 
-## 5.2. <SUBMOD.001.001>: Upload AML File
+![Swagger UI: Rest API Endpoints](https://elementies.com/images/aml/swaggerui-endpoints.png)
 
-This submodule performs the conversion and storage of an AML file. It takes the information from the frontend and stores the converted file in the MongoDB database.
-
-|   |   |
-|---|---|
-| **<SUBMOD.001.001>** | Conversion from AML to JSON logic |
-| **System requirements covered:** | /LF10/, /LF20/ |
-| **Service:** | <ul><li>POST request to upload the AML file with the conversion logic to JSON and to store it in the database</li></ul> |
-| **Interfaces:** | <ul><li>Response as JSend</li></ul> |
-| **Endpoint:** | <ul><li>POST: /file</li></ul> |
-| **External Data:** | <ul><li>Input data from the GUI</li><li>Output JSend</li></ul> |
-| **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
-
-## 5.3. <SUBMOD.001.002>: Get AML File 
+## 5.2. <SUBMOD.001.001>: Get AML Files
 
 This submodule contains the functionality to get all AML files or one AML file base on the ID from the database.
 
 |   |   |
 |---|---|
-| **<SUBMOD.001.002>:** | Get AML File based on ID or get all stored AML files |
-| **System requirements covered:** | /LF30/, /LF60/ |
-| **Service:** | <ul><li>GET request to get all stored AML files</li><li>GET request to get a stored AML file by ID</li></ul> |
+| **<SUBMOD.001.001>** | Get all stored AML Files |
+| **System requirements covered:** | /LF80/ |
+| **Service:** | <ul><li>GET request to get all stored AML files</li></ul> |
 | **Interfaces:** | <ul><li>Response as JSend</li></ul> |
-| **Endpoint:** | <ul><li>GET: /file</li><li>GET: /file/:ID</li></ul> |
-| **External Data:** | <ul><li>Input ID as parameter (not necessary)</li><li>Output JSend</li></ul> |
+| **Endpoint:** | <ul><li>**GET** /file</li></ul> |
+| **External Data:** | <ul><li>Output JSend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
-## 5.4. <SUBMOD.001.003>: Edit AML File 
+![Swagger UI: GET /file](https://elementies.com/images/aml/swaggerui-get-files.png)
+
+## 5.3. <SUBMOD.001.002>: Upload AML File
+
+This submodule performs the conversion and storage of an AML file. It takes the information from the frontend and stores the converted file in the MongoDB database.
+
+|   |   |
+|---|---|
+| **<SUBMOD.001.002>:** | Conversion from AML to JSON logic |
+| **System requirements covered:** | /LF20/, /LF30/ |
+| **Service:** | <ul><li>POST request to upload the AML file with the conversion logic to JSON and to store it in the database</li></ul> |
+| **Interfaces:** | <ul><li>Response as JSend</li></ul> |
+| **Endpoint:** | <ul><li>**POST** /file</li></ul> |
+| **External Data:** | <ul><li>Input data from the GUI as request body</li><li>Output JSend</li></ul> |
+| **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
+
+![Swagger UI: POST /file](https://elementies.com/images/aml/swaggerui-post-file.png)
+
+## 5.4. <SUBMOD.001.003>: Get AML File by ID
+
+This submodule contains the functionality to get all AML files or one AML file base on the ID from the database.
+
+|   |   |
+|---|---|
+| **<SUBMOD.001.003>:** | Get AML File based on ID or get all stored AML files |
+| **System requirements covered:** | /LF40/, /LF50/ |
+| **Service:** | <ul><li>GET request to get a stored AML file by ID</li></ul> |
+| **Interfaces:** | <ul><li>Response as JSend</li></ul> |
+| **Endpoint:** | <ul><li>**GET** /file/{id}</li></ul> |
+| **External Data:** | <ul><li>Input ID as parameter</li><li>Output JSend</li></ul> |
+| **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
+
+![Swagger UI: GET /file/{id}](https://elementies.com/images/aml/swaggerui-get-file-id.png)
+
+## 5.5. <SUBMOD.001.004>: Edit AML File
 
 This submodule allows to edit an existing AML file.
 
 |   |   |
 |---|---|
-| **<SUBMOD.001.003>:** | Edit AML File |
-| **System requirements covered:** | /LF40/ |
-| **Service:** | <ul><li>PUT request to update/edit a stored AML file</li></ul> |
+| **<SUBMOD.001.004>:** | Edit AML File |
+| **System requirements covered:** | /LF60/ |
+| **Service:** | <ul><li>•	PUT request to update/edit a stored AML file</li></ul> |
 | **Interfaces:** | <ul><li>Response as JSend</li></ul> |
-| **Endpoint:** | <ul><li>PUT: /file/:ID</li></ul> |
-| **External Data:** | <ul><li>Input Request body with updated data and ID as parameter</li><li>Output JSend</li></ul> |
+| **Endpoint:** | <ul><li>**PUT** /file/{id}</li></ul> |
+| **External Data:** | <ul><li>Input request body with updated data and ID as parameter</li><li>Output JSend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
-## 5.5. <SUBMOD.001.004>: Delete AML File 
+![Swagger UI: PUT /file/{id}](https://elementies.com/images/aml/swaggerui-put-file.png)
+
+## 5.6. <SUBMOD.001.005>: Delete AML File 
 
 The functionality to delete an existing AML file in the database is contained in this submodule.
 
 |   |   |
 |---|---|
-| **<SUBMOD.001.004>:** | Delete AML File |
-| **System requirements covered:** | /LF50/ |
+| **<SUBMOD.001.005>:** | Delete AML File |
+| **System requirements covered:** | /LF70/ |
 | **Service:** | <ul><li>DELETE request to delete a stored AML file</li></ul> |
 | **Interfaces:** | <ul><li>Response as JSend</li></ul> |
-| **Endpoint:** | <ul><li>DELETE: /file/:ID</li></ul> |
+| **Endpoint:** | <ul><li>**DELETE** /file/{id}</li></ul> |
 | **External Data:** | <ul><li>Input ID as parameter</li><li>Output JSend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
-## 5.6.	<MOD.002>: Database
+![Swagger UI: DELETE /file/{id}](https://elementies.com/images/aml/swaggerui-delete-file.png)
+
+## 5.7.	<MOD.002>: Database
 
 This module is about the storage. The uploaded AML file needs to be saved in a MongoDB database.
 
 |   |   |
 |---|---|
 | **<MOD.002>:** | Database |
-| **System requirements covered:** | /LF90/ |
-| **Service:** | <ul><li>Handle storage - Sort and filter documents</li><li>Save files in a specified schema</li></ul> |
+| **System requirements covered:** | /LF100/ |
+| **Service:** | <ul><li>Handle storage</li><li>Sort and filter documents</li><li>Save files in a specified schema</li></ul> |
 | **Interfaces:** | - |
-| **Endpoint:** | <ul><li>DELETE: /file/:ID</li></ul> |
 | **External Data:** | <ul><li>Output document from MongoDB which needs to be handled in the backend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/BACKEND |
 
-## 5.7. <MOD.003>: Graphical User Interface (Frontend)
+![Database File Schema](https://elementies.com/images/aml/database-file-schema.png)
+
+## 5.8. <MOD.003>: Graphical User Interface (Frontend)
 
 This module specifies and implements the graphical user interface and manages all possible in- and outputs.
 
@@ -223,7 +254,9 @@ This module specifies and implements the graphical user interface and manages al
 | **External Data:** | <ul><li>REST API JSend Output</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND |
 
-## 5.8. <SUBMOD.003.001>: Filtering
+![GUI Overview](https://elementies.com/images/aml/gui-overview.png)
+
+## 5.9. <SUBMOD.003.001>: Filtering
 
 This submodule contains the filtering frontend-side.
 
@@ -236,7 +269,9 @@ This submodule contains the filtering frontend-side.
 | **External Data:** | <ul><li>Loaded AML files</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND/aml-database-management/src/app/pages/general/home |
 
-## 5.9. <SUBMOD.003.002>: Paging 
+![GUI Filtering](https://elementies.com/images/aml/gui-filtering.jpg)
+
+## 5.10. <SUBMOD.003.002>: Paging 
 
 This submodule specified the paging for the existing AML files.
 
@@ -248,6 +283,8 @@ This submodule specified the paging for the existing AML files.
 | **Interfaces:** | <ul><li>Drop-down to select how many items should be shown per page</li></ul> |
 | **External Data:** | <ul><li>Loaded AML files</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND/aml-database-management/src/app/pages/general/home |
+
+![GUI Filtering](https://elementies.com/images/aml/gui-paging.jpg)
 
 # 6. Technical Concepts
 
