@@ -23,12 +23,14 @@
 * [3. Product Data](#3-product-data)
     * [3.1 AML files](#31-aml-files)
     * [3.2 JSON objects](#32-json-objects)
+    * [3.3 NPM Packages](#33-npm-packages)
 * [4. Product Data](#4-product-data)
     * [4.1 /NF10/Usability](#41-nf10usability)
     * [4.2 /NF20/Expandability](#42-nf20expandability)
     * [4.3 /NF30/Data Integrity](#43-nf30data-integrity)
     * [4.4 /NF40/Availability](#44-nf40availability)
-    * [4.5 /NF50/System Environment](#45-nf50system-environment)
+    * [4.5 /NF50/Availability](#45-nf50internationality)
+    * [4.5 /NF60/System Environment](#46-nf60system-environment)
 * [References](#references)
 * [Glossar](#glossar)
 
@@ -71,7 +73,7 @@ The user will have the ability to access the graphical user interface and upload
 
 ### 1.2.1 <UC.001> Upload AML files
 <table>
-<tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: File upload</td></tr>
+<tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: Share AML files using a web interface</td></tr>
 <tr><th>Use Cases Objective:</th><td>User wants to upload an AML file using a web-interface</td></tr>
 <tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
 <tr><th>Precondition:</th><td>-The web interface and backend server must be active<br>
@@ -85,7 +87,7 @@ The user will have the ability to access the graphical user interface and upload
 
 ### 1.2.2 <UC.002> Search for existing files
 <table>
-<tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: Search function</td></tr>
+<tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: Share AML files using a web interface</td></tr>
 <tr><th>Use Cases Objective:</th><td>User wants to search for an existing file in the web interface</td></tr>
 <tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
 <tr><th>Precondition:</th><td>-The web interface and backend server must be active</td></tr>
@@ -98,7 +100,7 @@ The user will have the ability to access the graphical user interface and upload
 
 ### 1.2.3 <UC.003> Download files
 <table>
-<tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: Manage saved files</td></tr>
+<tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: Share AML files using a web interface</td></tr>
 <tr><th>Use Cases Objective:</th><td>User wants to download an existing file</td></tr>
 <tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
 <tr><th>Precondition:</th><td>-The web interface and backend server must be active</td></tr>
@@ -111,7 +113,7 @@ The user will have the ability to access the graphical user interface and upload
 
 ### 1.2.4 <UC.004> Edit files
 <table>
-<tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: Manage saved files</td></tr>
+<tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: Share AML files using a web interface</td></tr>
 <tr><th>Use Cases Objective:</th><td>User wants to edit a saved file</td></tr>
 <tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
 <tr><th>Precondition:</th><td>-The web interface and backend server must be active</td></tr>
@@ -124,7 +126,7 @@ The user will have the ability to access the graphical user interface and upload
 
 ### 1.2.5 <UC.005> Delete files
 <table>
-<tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: Manage saved files</td></tr>
+<tr><th>Related Business Process:</th><td>&lt;BP.001 &gt;: Share AML files using a web interface</td></tr>
 <tr><th>Use Cases Objective:</th><td>User wants to delete a saved file</td></tr>
 <tr><th>System Boundary:</th><td>The web interface is the system boundary</td></tr>
 <tr><th>Precondition:</th><td>-The web interface and backend server must be active</td></tr>
@@ -232,6 +234,9 @@ The data used in this application is based on the AML files the user uploads. Th
 ### 3.2 /LD20/JSON objects
 The uploaded AML file has to be saved in a MongoDB database which is based on JSON. This is why the AML files have to be converted into JSON by writing the content of the file into one string which is saved as one JSON object. In the database, the entries are all JSON ob-jects with one object, the string with the content of the AML files.
 
+### 3.3 /LD30/NPM Packages
+The application is developed on the base of NodeJS. NodeJS supports packages that can be installed and then used in the project. This application has the package ngx-translate in-stalled which is for automatically translating text on the GUI, to the selected language. The package express.js is also installed to support the development of the backend. Lastly the package JSend is installed to assist with the formatting of the JSON responses of the REST API.
+
 # 4. Non-Functional Requirements
 This section describes the already known non-functional requirements for the product.
 
@@ -247,7 +252,10 @@ The system should be able to save valid XML data in the database, while data int
 ### 4.4 /NF40/Availability
 The system should run without any downtimes and be accessible from any location at any time.
 
-### 4.5 /NF50/System Environment
+### 4.5 /NF50/Internationality
+The application should be available in several languages, both German and English will be supported.
+
+### 4.6 /NF60/System Environment
 The system should run on any operating system with a web browser installed.
 
 # References
