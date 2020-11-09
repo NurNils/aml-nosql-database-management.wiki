@@ -41,8 +41,9 @@
 | 0.2      | 24.11.2020    | Namid Marxen   | added use cases            |
 | 0.3      | 02.11.2020    | Namid Marxen   | added Product Requirements |
 | 0.4      | 04.11.2020    | Namid Marxen   | added Product Data         |
-| 0.5      | 05.11.2020    | Namid Marxen   | complete overhaul          |
-| 1.0      | 06.11.2020    | Namid Marxen   | Final version              |
+| 0.5      | 05.11.2020    | Namid Marxen   | changed Product Data       |
+| 0.6      | 09.11.2020    | Namid Marxen   | complete overhaul          |
+| 1.0      | 10.11.2020    | Namid Marxen   | Final version              |
 
 # 1. Introduction
 This software is targeted at users, who want to manage all their AML files in one place, to make them easily accessible and saved securely on a database. The finished product should allow engineers to share and access their AML documents with others. The files are selected from the user’s computer and then uploaded with a web-interface. As we are implementing the product as a web application, the product will be accessible anywhere, from any web-capable end device. The process of finding existing documents and uploading your own doc-uments should be fast and easy, even for non-engineers. Therefore, our target-group are not only engineers, but any person who wishes to inspect and understand AML documents. This is why a user-friendly web-interface is important for this project.
