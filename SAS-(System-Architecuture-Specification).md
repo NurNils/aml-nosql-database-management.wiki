@@ -264,8 +264,6 @@ The functionality to delete an existing AML file in the database is contained in
   <figcaption><i>Figure 9 - Swagger UI: DELETE /file/{id}</i></figcaption>
 </figure>
 
-**
-
 ## 5.7.	<MOD.002>: Database
 
 This module is about the storage. The uploaded AML file needs to be saved in a MongoDB database.
