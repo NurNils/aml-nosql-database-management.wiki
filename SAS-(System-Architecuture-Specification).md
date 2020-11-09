@@ -179,7 +179,7 @@ This submodule contains the functionality to get all AML files or one AML file b
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
 <figure>
-  <img width="900" alt="Swagger UI: GET /file" src="https://elementies.com/images/aml/swaggerui-get-files.png">
+  <img alt="Swagger UI: GET /file" src="https://elementies.com/images/aml/swaggerui-get-files.png">
   <br>
   <figcaption><i>Figure 5 - Swagger UI: GET /file</i></figcaption>
 </figure>
@@ -199,7 +199,7 @@ This submodule performs the conversion and storage of an AML file. It takes the 
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
 <figure>
-  <img width="900" alt="Swagger UI: POST /file" src="https://elementies.com/images/aml/swaggerui-post-file.png">
+  <img alt="Swagger UI: POST /file" src="https://elementies.com/images/aml/swaggerui-post-file.png">
   <br>
   <figcaption><i>Figure 6 - Swagger UI: POST /file</i></figcaption>
 </figure>
@@ -219,7 +219,7 @@ This submodule contains the functionality to get all AML files or one AML file b
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
 <figure>
-  <img width="900" alt="Swagger UI: GET /file/{id}" src="https://elementies.com/images/aml/swaggerui-get-file-id.png">
+  <img alt="Swagger UI: GET /file/{id}" src="https://elementies.com/images/aml/swaggerui-get-file-id.png">
   <br>
   <figcaption><i>Figure 7 - Swagger UI: GET /file/{id}</i></figcaption>
 </figure>
@@ -239,7 +239,7 @@ This submodule allows to edit an existing AML file.
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
 <figure>
-  <img width="900" alt="Swagger UI: PUT /file/{id}" src="https://elementies.com/images/aml/swaggerui-put-file.png">
+  <img alt="Swagger UI: PUT /file/{id}" src="https://elementies.com/images/aml/swaggerui-put-file.png">
   <br>
   <figcaption><i>Figure 8 - Swagger UI: PUT /file/{id}</i></figcaption>
 </figure>
@@ -259,7 +259,7 @@ The functionality to delete an existing AML file in the database is contained in
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
 <figure>
-  <img width="900" alt="Swagger UI: DELETE /file/{id}" src="https://elementies.com/images/aml/swaggerui-delete-file.png">
+  <img alt="Swagger UI: DELETE /file/{id}" src="https://elementies.com/images/aml/swaggerui-delete-file.png">
   <br>
   <figcaption><i>Figure 9 - Swagger UI: DELETE /file/{id}</i></figcaption>
 </figure>
@@ -280,7 +280,7 @@ This module is about the storage. The uploaded AML file needs to be saved in a M
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/BACKEND |
 
 <figure>
-  <img width="900" alt="Database File Schema" src="https://elementies.com/images/aml/database-file-schema.png">
+  <img alt="Database File Schema" src="https://elementies.com/images/aml/database-file-schema.png">
   <br>
   <figcaption><i>Figure 10 - Database File Schema</i></figcaption>
 </figure>
@@ -299,7 +299,7 @@ This module specifies and implements the graphical user interface and manages al
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND |
 
 <figure>
-  <img width="900" alt="GUI Overview" src="https://elementies.com/images/aml/gui-overview.png">
+  <img alt="GUI Overview" src="https://elementies.com/images/aml/gui-overview.png">
   <br>
   <figcaption><i>Figure 11 - GUI Overview</i></figcaption>
 </figure>
@@ -318,7 +318,7 @@ This submodule contains the filtering frontend-side.
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND/aml-database-management/src/app/pages/general/home |
 
 <figure>
-  <img width="900" alt="GUI Filtering" src="https://elementies.com/images/aml/gui-filtering.jpg">
+  <img alt="GUI Filtering" src="https://elementies.com/images/aml/gui-filtering.jpg">
   <br>
   <figcaption><i>Figure 12 - GUI Filtering</i></figcaption>
 </figure>
@@ -337,7 +337,7 @@ This submodule specified the paging for the existing AML files.
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND/aml-database-management/src/app/pages/general/home |
 
 <figure>
-  <img width="900" alt="GUI Paging" src="https://elementies.com/images/aml/gui-paging.jpg">
+  <img alt="GUI Paging" src="https://elementies.com/images/aml/gui-paging.jpg">
   <br>
   <figcaption><i>Figure 13 - GUI Paging</i></figcaption>
 </figure>
