@@ -67,11 +67,11 @@ There also should be a tool with a graphical user interface, which uses a REST A
 | **NodeJS** | NodeJS is a JavaScript free and open source cross-platform for server-side programming that allows users to build network applications quickly. |
 | **npm** | Node Package Manager |
 | **REST** | Representational State Transfer |
-| **XML** | Extensible Markup Language is a markup language to save data in an orga-nized way, to make it human- and machine-readable. |
+| **XML** | Extensible Markup Language is a markup language to save data in an organized way, to make it human- and machine-readable. |
 
 # 2. System Overview
 
-The system will work as follows: The user specifies an AML file on the web-app and uploads it via a HTTP POST request. The frontend checks the file type via form. The REST API checks the size of that file. If the type and size are valid, the system performs the conversion to the JSON format after uploading it. The result will be saved in the MongoDB database as a doc-ument. This saved document will be returned to the frontend as a JSend response. In the An-gular GUI it will be listed for the user to perform actions like edit, download, and delete.
+The system will work as follows: The user specifies an AML file on the web-app and uploads it via a HTTP POST request. The frontend checks the file type via form. The REST API checks the size of that file. If the type and size are valid, the system performs the conversion to the JSON format after uploading it. The result will be saved in the MongoDB database as a document. This saved document will be returned to the frontend as a JSend response. In the Angular GUI it will be listed for the user to perform actions like edit, download, and delete.
 
 ## 2.1. System Environment 
 
@@ -89,11 +89,11 @@ The following quality goals listed below should be achieved by the following arc
 
 ### 2.3.1. Usability
 
-By offering the tool for any web browser, a high degree of user-friendliness is achieved for everybody. This means, users can work with the graphical user interface on any web brows-er.
+By offering the tool for any web browser, a high degree of user-friendliness is achieved for everybody. This means, users can work with the graphical user interface on any web browser.
 
 ### 2.3.2. Maintainability
 
-Dividing the project into smaller modules should help to make the software easier to ana-lyse, maintain, update, and modify. The result of dividing the software into smaller modules is shown in chapter 3. Architectural Concept.
+Dividing the project into smaller modules should help to make the software easier to analyse, maintain, update, and modify. The result of dividing the software into smaller modules is shown in chapter 3. Architectural Concept.
 
 ### 2.3.3. Portability
 
@@ -106,7 +106,7 @@ The system will be based on the MEAN (MongoDB, Express.js, Angular, Node.js)-Sta
 ## 3.1. Architectural Model
 
 The system can be divided into three main parts. 
-Firstly, the frontend GUI, where the user can upload, edit, show, and delete an AML file. Sec-ondly, the REST API handles the conversion of the AML file to JSON, CRUD functionalities and the connection to the database. Finally, the database is used to store the files.
+Firstly, the frontend GUI, where the user can upload, edit, show, and delete an AML file. Secondly, the REST API handles the conversion of the AML file to JSON, CRUD functionalities and the connection to the database. Finally, the database is used to store the files.
 
 <figure>
   <img width="700" alt="Architecture Model" src="https://elementies.com/images/aml/architectural-concept-figure.jpg">
@@ -123,7 +123,7 @@ Firstly, the frontend GUI, where the user can upload, edit, show, and delete an 
 </figure>
 
 <br><br>
-The main part of the whole project is the connection between all the three developed ser-vices. It is divided in frontend, backend, and database. Front- and backend can work as a stand-alone project. They communicate via HTTP requests to upload, edit, and delete an AML file.
+The main part of the whole project is the connection between all the three developed services. It is divided in frontend, backend, and database. Front- and backend can work as a stand-alone project. They communicate via HTTP requests to upload, edit, and delete an AML file.
 
 The backend contains CRUD functionalities for the stored AML files. Only the backend is authorized to store, get, and update data in the defined table in the database. 
 
