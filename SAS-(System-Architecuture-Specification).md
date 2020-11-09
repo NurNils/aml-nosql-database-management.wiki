@@ -178,8 +178,11 @@ This submodule contains the functionality to get all AML files or one AML file b
 | **External Data:** | <ul><li>Output JSend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
-![Swagger UI: GET /file](https://elementies.com/images/aml/swaggerui-get-files.png)
-*Figure 5 - Swagger UI: GET /file*
+<figure>
+  <img width="900" alt="Swagger UI: GET /file" src="https://elementies.com/images/aml/swaggerui-get-files.png">
+  <br>
+  <figcaption><i>Figure 5 - Swagger UI: GET /file</i></figcaption>
+</figure>
 
 ## 5.3. <SUBMOD.001.002>: Upload AML File
 
@@ -195,8 +198,11 @@ This submodule performs the conversion and storage of an AML file. It takes the 
 | **External Data:** | <ul><li>Input data from the GUI as request body</li><li>Output JSend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
-![Swagger UI: POST /file](https://elementies.com/images/aml/swaggerui-post-file.png)
-*Figure 6 - Swagger UI: POST /file*
+<figure>
+  <img width="900" alt="Swagger UI: POST /file" src="https://elementies.com/images/aml/swaggerui-post-file.png">
+  <br>
+  <figcaption><i>Figure 6 - Swagger UI: POST /file</i></figcaption>
+</figure>
 
 ## 5.4. <SUBMOD.001.003>: Get AML File by ID
 
@@ -212,8 +218,11 @@ This submodule contains the functionality to get all AML files or one AML file b
 | **External Data:** | <ul><li>Input ID as parameter</li><li>Output JSend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
-![Swagger UI: GET /file/{id}](https://elementies.com/images/aml/swaggerui-get-file-id.png)
-*Figure 7 - Swagger UI: GET /file/{id}*
+<figure>
+  <img width="900" alt="Swagger UI: GET /file/{id}" src="https://elementies.com/images/aml/swaggerui-get-file-id.png">
+  <br>
+  <figcaption><i>Figure 7 - Swagger UI: GET /file/{id}</i></figcaption>
+</figure>
 
 ## 5.5. <SUBMOD.001.004>: Edit AML File
 
@@ -229,8 +238,11 @@ This submodule allows to edit an existing AML file.
 | **External Data:** | <ul><li>Input request body with updated data and ID as parameter</li><li>Output JSend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
-![Swagger UI: PUT /file/{id}](https://elementies.com/images/aml/swaggerui-put-file.png)
-*Figure 8 - Swagger UI: PUT /file/{id}*
+<figure>
+  <img width="900" alt="Swagger UI: PUT /file/{id}" src="https://elementies.com/images/aml/swaggerui-put-file.png">
+  <br>
+  <figcaption><i>Figure 8 - Swagger UI: PUT /file/{id}</i></figcaption>
+</figure>
 
 ## 5.6. <SUBMOD.001.005>: Delete AML File 
 
@@ -246,8 +258,13 @@ The functionality to delete an existing AML file in the database is contained in
 | **External Data:** | <ul><li>Input ID as parameter</li><li>Output JSend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/SOURCE/BACKEND/aml-database-management-api/server.js |
 
-![Swagger UI: DELETE /file/{id}](https://elementies.com/images/aml/swaggerui-delete-file.png)
-*Figure 9 - Swagger UI: DELETE /file/{id}*
+<figure>
+  <img width="900" alt="Swagger UI: DELETE /file/{id}" src="https://elementies.com/images/aml/swaggerui-delete-file.png">
+  <br>
+  <figcaption><i>Figure 9 - Swagger UI: DELETE /file/{id}</i></figcaption>
+</figure>
+
+**
 
 ## 5.7.	<MOD.002>: Database
 
@@ -262,8 +279,11 @@ This module is about the storage. The uploaded AML file needs to be saved in a M
 | **External Data:** | <ul><li>Output document from MongoDB which needs to be handled in the backend</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/BACKEND |
 
-![Database File Schema](https://elementies.com/images/aml/database-file-schema.png)
-*Figure 10 - Database File Schema*
+<figure>
+  <img width="900" alt="Database File Schema" src="https://elementies.com/images/aml/database-file-schema.png">
+  <br>
+  <figcaption><i>Figure 10 - Database File Schema</i></figcaption>
+</figure>
 
 ## 5.8. <MOD.003>: Graphical User Interface (Frontend)
 
@@ -278,8 +298,11 @@ This module specifies and implements the graphical user interface and manages al
 | **External Data:** | <ul><li>REST API JSend Output</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND |
 
-![GUI Overview](https://elementies.com/images/aml/gui-overview.png)
-*Figure 11 - GUI Overview*
+<figure>
+  <img width="900" alt="GUI Overview" src="https://elementies.com/images/aml/gui-overview.png">
+  <br>
+  <figcaption><i>Figure 11 - GUI Overview</i></figcaption>
+</figure>
 
 ## 5.9. <SUBMOD.003.001>: Filtering
 
@@ -294,8 +317,11 @@ This submodule contains the filtering frontend-side.
 | **External Data:** | <ul><li>Loaded AML files</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND/aml-database-management/src/app/pages/general/home |
 
-![GUI Filtering](https://elementies.com/images/aml/gui-filtering.jpg)
-*Figure 12 - GUI Filtering*
+<figure>
+  <img width="900" alt="GUI Filtering" src="https://elementies.com/images/aml/gui-filtering.jpg">
+  <br>
+  <figcaption><i>Figure 12 - GUI Filtering</i></figcaption>
+</figure>
 
 ## 5.10. <SUBMOD.003.002>: Paging 
 
@@ -310,8 +336,11 @@ This submodule specified the paging for the existing AML files.
 | **External Data:** | <ul><li>Loaded AML files</li></ul> |
 | **Storage location:** | https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/tree/master/SOURCE/FRONTEND/aml-database-management/src/app/pages/general/home |
 
-![GUI Filtering](https://elementies.com/images/aml/gui-paging.jpg)
-*Figure 13 - GUI Paging*
+<figure>
+  <img width="900" alt="GUI Paging" src="https://elementies.com/images/aml/gui-paging.jpg">
+  <br>
+  <figcaption><i>Figure 13 - GUI Paging</i></figcaption>
+</figure>
 
 # 6. Technical Concepts
 
