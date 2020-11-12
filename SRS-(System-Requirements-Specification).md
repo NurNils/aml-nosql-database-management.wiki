@@ -17,7 +17,7 @@
     * [2.6 /LF60/Edit files](#26-lf60edit-files)
     * [2.7 /LF70/Delete files](#27-lf70delete-files)
     * [2.8 /LF80/List all files](#28-lf80list-all-files)
-    * [2.9 /LF90/About Page](#29-lf90about-page)
+    * [2.9 /LF90/Info Page](#29-lf90info-page)
     * [2.10 /LF100/Database](#210-lf100database)
     * [2.11 /LF110/REST API](#211-lf110rest-api)
 * [3. Product Data](#3-product-data)
