@@ -269,7 +269,7 @@ The system should run on any operating system with a web browser installed.
 
 [5] [http://expressjs.com](http://expressjs.com)
 
-[6] [http://developer.mozilla.org/en-US/docs/Learn/Serverside/Express_Nodejs/Introduction](http://developer.mozilla.org/en-US/docs/Learn/Serverside/Express_Nodejs/Introduction)
+[6] [http://developer.mozilla.org/en-US/docs/Learn/server-side/express_nodejs/Introduction](http://developer.mozilla.org/en-US/docs/Learn/server-side/express_nodejs/Introduction)
 
 # Glossar
 **AML** Automation Markup Language is an open standard data format for storing and 
