@@ -118,7 +118,7 @@ Firstly, the frontend GUI, where the user can upload, edit, show, and delete an 
 ## 3.2. Component Diagram
 
 <figure>
-  <img width="700" alt="Component Diagram" src="https://elementies.com/images/aml/component-diagram-figure.jpg">
+  <img width="700" alt="Component Diagram" src="https://elementies.com/images/aml/component-diagram.jpg">
   <br>
   <figcaption><i>Figure 2 - Component Diagram</i></figcaption>
 </figure>
