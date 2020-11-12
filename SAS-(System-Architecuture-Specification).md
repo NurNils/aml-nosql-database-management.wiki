@@ -109,7 +109,7 @@ The system will be based on the MEAN (MongoDB, Express.js, Angular, Node.js)-Sta
 The system can be divided into three main parts. 
 Firstly, the frontend GUI, where the user can upload, edit, show, and delete an AML file. Secondly, the REST API handles the conversion of the AML file to JSON, CRUD functionalities and the connection to the database. Finally, the database is used to store the files.
 
-<figure>
+<figure id="figure-1">
   <img width="700" alt="Architecture Model" src="https://elementies.com/images/aml/architectural-concept-figure.jpg">
   <br>
   <figcaption><i>Figure 1 - Architectural Model</i></figcaption>
@@ -117,7 +117,7 @@ Firstly, the frontend GUI, where the user can upload, edit, show, and delete an 
 
 ## 3.2. Component Diagram
 
-<figure>
+<figure id="figure-2">
   <img width="700" alt="Component Diagram" src="https://elementies.com/images/aml/component-diagram.jpg">
   <br>
   <figcaption><i>Figure 2 - Component Diagram</i></figcaption>
@@ -385,17 +385,17 @@ The software is composed of different modules. These modules are tested separate
 The program and code can be cloned via GitHub.
 
 # 7. Figures
-* [Figure 1 - Architectural Model](#1-Introduction)
-* [Figure 2 - Component Diagram](#1-Introduction)
-* [Figure 3 - Systemdesign](#1-Introduction)
-* [Figure 4 - Swagger UI: REST API Endpoints](#1-Introduction)
-* [Figure 5 - Swagger UI: GET /file](#1-Introduction)
-* [Figure 6 - Swagger UI: POST /file](#1-Introduction)
-* [Figure 7 - Swagger UI: GET /file/{id}](#1-Introduction)
-* [Figure 8 - Swagger UI: PUT /file/{id}](#1-Introduction)
-* [Figure 9 - Swagger UI: DELETE /file/{id}](#1-Introduction)
-* [Figure 10 - Database File Schema](#1-Introduction)
-* [Figure 11 - GUI Overview](#1-Introduction)
-* [Figure 12 - GUI Filtering](#1-Introduction)
-* [Figure 13 - GUI Paging](#1-Introduction)
+* [Figure 1 - Architectural Model](#figure-1)
+* [Figure 2 - Component Diagram](#figure-2)
+* [Figure 3 - Systemdesign](#figure-3)
+* [Figure 4 - Swagger UI: REST API Endpoints](#figure-4)
+* [Figure 5 - Swagger UI: GET /file](#figure-5)
+* [Figure 6 - Swagger UI: POST /file](#figure-6)
+* [Figure 7 - Swagger UI: GET /file/{id}](#figure-7)
+* [Figure 8 - Swagger UI: PUT /file/{id}](#figure-8)
+* [Figure 9 - Swagger UI: DELETE /file/{id}](#figure-9)
+* [Figure 10 - Database File Schema](#figure-10)
+* [Figure 11 - GUI Overview](#figure-11)
+* [Figure 12 - GUI Filtering](#figure-12)
+* [Figure 13 - GUI Paging](#figure-13)
 
