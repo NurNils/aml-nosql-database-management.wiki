@@ -136,7 +136,7 @@ Additionally, the response from back- to frontend will be in the JSend format to
 # 4. Systemdesign
 
 <figure>
-  <img width="700" alt="Systemdesign" src="https://elementies.com/images/aml/systemdesign-figure.jpg">
+  <img width="700" alt="Systemdesign" src="https://elementies.com/images/aml/systemdesign-figure.png">
   <br>
   <figcaption><i>Figure 3 - Systemdesign</i></figcaption>
 </figure>
