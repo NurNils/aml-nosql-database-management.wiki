@@ -46,6 +46,7 @@
 | 0.4      | 31.10.2020    | Nils-Christopher Wiesenauer | added subsystemspecification |
 | 0.5      | 01.11.2020    | Nils-Christopher Wiesenauer | finished technical concepts |
 | 0.6      | 08.11.2020    | Nils-Christopher Wiesenauer | added figures and fixed some issues |
+| 0.7      | 12.11.2020    | Nils-Christopher Wiesenauer | updated figures |
 
 # 1. Introduction
 
