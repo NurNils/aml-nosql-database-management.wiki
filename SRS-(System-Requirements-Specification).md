@@ -46,15 +46,17 @@
 | 1.0      | 10.11.2020    | Namid Marxen   | Final version              |
 
 # 1. Introduction
-This software is targeted at users, who want to manage all their AML files in one place, to make them easily accessible and saved securely on a database. The finished product should allow engineers to share and access their AML documents with others. The files are selected from the user’s computer and then uploaded with a web-interface. As we are implementing the product as a web application, the product will be accessible anywhere, from any web-capable end device. The process of finding existing documents and uploading your own documents should be fast and easy, even for non-engineers. Therefore, our target-group are not only engineers, but any person who wishes to inspect and understand AML documents. This is why a user-friendly web-interface is important for this project.
+This software is targeted at users, who want to manage all their AML files in one place, to make them easily accessible and saved securely on a database. The finished product should allow engineers to share and access their AML documents with others. The files are selected from the user’s computer and then uploaded with a web-interface. As we are implementing the product as a web application, the product will be accessible anywhere, from any web-capable end device. The process of finding existing documents and uploading your own documents should be fast and easy, even for non-engineers. Therefore, our target-group are not only engineers, but any person who wishes to inspect AML documents. This is why a user-friendly web-interface is important for this project.
 
-It is the goal of this project to develop a web application that allows the user to perform the **CRUD** (Create, Read, Update, Delete) operations on AML files. These functions must be accessible in the graphical user interface in form of the web application. To achieve this, the user will see a list of all files in the database where he can click on one of the files, to perform to either delete, edit or download the entry. He also has the ability to upload files to the database and search for existing entries with an ID-based search field.
+It is the goal of this project to develop a web application that allows the user to perform the **CRUD** (Create, Read, Update, Delete) operations on AML files. These functions must be ac-cessible in the graphical user interface in form of the web application. To achieve this, the user will see a list of all files in the database where he can click on one of the files, to either delete, edit or download the entry. He also has the ability to upload files to the database and search for existing entries with an ID-based search field.
 
 ## 1.1 Product Environment
-The frontend should be implemented with Angular. The Backend should be implemented with ExpressJS and NodeJS. A MongoDB database should be used to store the AML documents in JSON format. 
-As AML is based on XML and MongoDB is only able to store JSON files. It is necessary to model and implement a conversion function for our AML documents from and to the JSON format. 
+The frontend should be implemented with Angular. The Backend should be implemented with ExpressJS and NodeJS. A MongoDB database should be used to store the AML docu-ments in JSON format. 
+As AML is based on XML and MongoDB is only able to store JSON files, it is necessary to model and implement a conversion function for our AML documents from and to the JSON format. 
 
 **A**utomation **M**arkup **L**anguage (AML) is an XML based data format to store and share engineering data about parts of production plants. These objects can consist of multiple other objects and be part of a larger assembly of objects. For example, an AML document can describe a screw, a claw, a robot or a complete manufacturing cell in different levels of detail. [3]
+
+![Product Environment](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/product-environment.jpg "Product Environment")
 
 In simple terms, NodeJS is a JavaScript free and open source cross-platform for server-side programming that allows users to build network applications quickly. The runtime is intended for use outside of a browser context (i.e. running directly on a computer or server OS). As such, the environment omits browser-specific JavaScript APIs and adds support for more traditional OS APIs including HTTP and file system libraries. [4]
 
@@ -64,11 +66,8 @@ Angular is a TypeScript based front-end framework which is published as open sou
 
 MongoDB is a document-oriented NoSQL database used for high volume data storage. Instead of using tables and rows as in the traditional relational databases, MongoDB makes use of collections and documents. Documents consist of key-value pairs which are the basic unit of data in MongoDB. [2]
 
-![Product Environment](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/product-environment.jpg "Product Environment")
-
 ## 1.2 Use Cases
-This project will be implemented with a graphical user interface. 
-The user will have the ability to access the graphical user interface and upload AutomationML files in XML format, which will be saved into a database. He can then download, edit and delete the entries through the web-page. The user can also search for a saved file based on the ID.
+This project will be implemented with a graphical user interface. The user will have the ability to access the graphical user interface and upload AutomationML files in XML format, which will be saved into a database. He can then download, edit and delete the entries through the web-page. The user can also search for a saved file based on the ID.
 
 ![Use Case Overview Diagram](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/use-case-overview-diagram.jpg "Use Case Overview Diagram")
 
@@ -167,7 +166,7 @@ When the file upload was successful and is now temporarily saved on the server, 
 </tr></table>
 
 ### 2.4 /LF70/Search for files
-The user can search in the database for existing entries using the ID of the file. He can type the ID in a search field on the web page and the application searches in the database for matching entries. The entries that are found, are shown in the user interface in a list of files. He can then select each file and click on it. He also has the ability to filter elements, for example by name or upload date.
+The user can search in the database for existing entries using the ID of the file. He can type the ID in a search field on the web page and the application searches in the database for matching entries. The entries that are found, are shown in the user interface in a list of files. He can then select each file and click on it. He also has the ability to filter elements, for ex-ample by name or upload date.
 <table><tr><th>Input field</th>
 <th>Value Range&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </th>
 </tr><tr>
@@ -178,7 +177,7 @@ The user can search in the database for existing entries using the ID of the fil
 ![Search bar](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/search-bar.png "Search bar")
 
 ### 2.5 /LF40/Download files
-Once the user has uploaded some files and the files are saved to the database, the user should also be able to download the saved files from the database. The user selects a file that he wants to download and then clicks on a download button. The saved file is then converted back into an AML file and the download from the server starts by beginning the download process from the browser.
+Once the user has uploaded some files and the files are saved to the database, the user should also be able to download the saved files from the database. The user selects a file that he wants to download and then clicks on a download button. The saved file is then con-verted back into an AML file and the download from the server starts by beginning the download process from the browser.
 <table><tr><th>Input field</th>
 <th>Value Range&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </th>
 </tr><tr>
@@ -211,18 +210,18 @@ The user can select a file, saved in the database and then click on a delete but
 ![Delete button](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/delete-button.png "Delete button")
 
 ### 2.8 /LF80/List all files
-The software shall be able to provide the user with the ability to list all files that are saved in the database. In the web-interface, all the entries are listed in boxes with buttons on them, which provides access to the functions listed above. When there are too many entries available for one page, the system provides a pagination system, which allows a more user-friendly listing of the files.
+The software shall be able to provide the user with the ability to list all files that are saved in the database. In the web-interface, all the entries are listed in boxes with buttons on them, which provides access to the functions listed above. When there are too many entries avail-able for one page, the system provides a pagination system, which allows a more user-friendly listing of the files.
 
 ![List of files](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/list-of-files.png "List of files")
 
-### 2.9 /LF90/About Page
-The user has the ability to click on the about page to see how the page works and more information on the development. On the page he can also see the imprint where he can find more information about the creators. On the about page the web-interface is explained so that the user has a guide when he does not know how a function works.
+### 2.9 /LF90/Info Page
+The user has the ability to click on the info page to see how the page works and more infor-mation on the development. On the info page the web-interface is explained so that the user has a guide when he does not know how a function works.
 
 ### 2.10 /LF100/Database
-When a file is uploaded to the server it is converted from an AML format to a JSON format so that it can be saved in the MongoDB database. In the database all the files are stored in an efficient way. The content of the files is saved as a string and then converted into one JSON object, so that each file has their own database entry, with the JSON object as the content.
+When a file is uploaded to the server it is converted from an AML format to a JSON format so that it can be saved in the MongoDB database. In the database all the files are stored in an efficient way. The content of the files is saved as a string and then converted into one JSON object, so that each file has their own database entry, with the JSON object as the con-tent.
 
 ### 2.11 /LF110/REST API
-The system should support an interface which supports the communication between the frontend and the database. This is achieved with the help of the backend based on NodeJS and ExpressJS. Here the necessary requests are defined and the connection to the database is established. The GUI sends requests to the backend where they are processed. For example, when the user uploads a file, he does this with the help of the GUI. The uploaded file is then sent to the backend where it is converted and stored in the database.
+he system should support an interface which supports the communication between the frontend and the database. This is achieved with the help of the backend based on NodeJS and ExpressJS. Here the necessary requests are defined and the connection to the database is established. The GUI sends requests to the backend where they are processed. For exam-ple, when the user uploads a file, he does this with the help of the GUI. The uploaded file is then sent to the backend where it is converted and stored in the database.
 
 ![REST API](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/rest-api.png "API")
 
