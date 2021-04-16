@@ -12,14 +12,14 @@
 * [References/Standards](#11-References/Standards)
 * [Testcases](#12-Testcases)
     * [Testsuite <TS-001> DD2AML Database>](#TS-001)
-        * [<TC-001-001> (Name des ersten Testcase)](#TC-001-001)
-        * [<TC-001-002> (Name des zweiten Testcase)](#TC-001-002)
+        * [<TC-001-001> Name des ersten Testcase](#TC-001-001)
+        * [<TC-001-002> Name des zweiten Testcase](#TC-001-002)
     * [Testsuite <TS-002> DD2AML REST API>] (#TS-002)
-        * [<TC-002-001> (Name des ersten Testcase)](#TC-002-001)
-        * [<TC-002-002> (Name des zweiten Testcase)](#TC-002-002)
+        * [<TC-002-001> Name des ersten Testcase](#TC-002-001)
+        * [<TC-002-002> Name des zweiten Testcase](#TC-002-002)
     * [Testsuite <TS-003> Graphical User Interface>](#TS-003)
-        * [<TC-003-001> (Name des ersten Testcase)](#TC-003-001)
-        * [<TC-003-002> (Name des zweiten Testcase)](#TC-003-002)
+        * [<TC-003-001> Name des ersten Testcase](#TC-003-001)
+        * [<TC-003-002> Name des zweiten Testcase](#TC-003-002)
 
 
 # Changelog
