@@ -44,8 +44,13 @@ The STP (System Test Plan) specifies the test strategy and test planning. It ref
 The following requirements must be verified, as long as they are not classified as “not to be tested”. This table shows the test coverage between functionality and test suites or test cases.
 | Requirement-ID| Description| Priority| Testsuite ID|
 | -------- |---------------|----------------|----------------------------|
-| LF10: Graphical User Interface      | The user is able to interact with the system via a graphical user interface in form of a web-interface based on Angular. It shall provide the user with information about the saved files and the ability to edit, delete, download or upload files with the GUI. | A   |TS-001|
-| LF20: Upload files      | The user should have the ability to upload files that are saved locally on the computer of the user with the help of a browser and the graphical user interface. The system should be able to detect if the chosen file is an .aml file and only allow to upload AML files. If the selected file is an .aml file, the file should be uploaded to the server and otherwise the user should see an error message.    | A   | TS-001|
+| LF10: Graphical User Interface      | The GUI provides the user with information about the saved files and the ability to edit, delete, download or upload files with the GUI. | A   |TS-001|
+| LF20: Upload files | The user should have the ability to upload files that are saved locally on the computer of the user with the help of a browser and the graphical user interface. The system should be able to detect if the chosen file is an .aml file and only allow to upload AML files.| A   | TS-001|
+| LF30: Conversion from XML to JSON | Uploaded file is converted to a JSON format, so it can be saved in a MongoDB database. One JSON okbject contains the entire file content as a string. | A | TS-001|
+| LF40: Search for files | -Search for entries by by ID
+-Filter files by different parameters, e.g. upload date    | A   | TS-001|
+
+
 
 
 # 6. Test Preparation Strategies
