@@ -44,7 +44,7 @@ The STP (System Test Plan) specifies the test strategy and test planning. It ref
 The following requirements must be verified, as long as they are not classified as “not to be tested”. This table shows the test coverage between functionality and test suites or test cases.
 | Requirement-ID| Description| Priority| Testsuite ID|
 | -------- |---------------|----------------|----------------------------|
-| 0.1      | 16.4.2021    | Johannes Timter   | created                    |
+| LF10: Graphical User Interface      | The user is able to interact with the system via a graphical user interface in form of a web-interface based on Angular. It shall provide the user with information about the saved files and the ability to edit, delete, download or upload files with the GUI. | A   |TS-001|
 
 
 # 6. Test Preparation Strategies
