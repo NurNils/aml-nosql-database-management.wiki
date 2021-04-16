@@ -1,7 +1,6 @@
 # Contents
 * [Changelog](#1-Changelog)
 * [Scope](#2-Sope)
-The STP (System Test Plan) specifies the test strategy and test planning. It references tests to be performed to verify the accordance of the demanded features given by the SRS (System Requirements Specification) to the implemented features. The document derived from the STP is the STR (System Test Report) where additionally the results are given.
 * [Definitions](#3-Definitions)
 * [Product Names and Attributes](#4-Product-Names-and-Attributes)
 * [Features](#5-features)
@@ -23,16 +22,15 @@ The STP (System Test Plan) specifies the test strategy and test planning. It ref
         * [&lt;TC-003-002&gt; Name des zweiten Testcase](#TC-003-002)
 
 
-# Changelog
+# 1. Changelog
 | Version  | Date          | Author         | Comment                    |
 | -------- |---------------|----------------|----------------------------|
 | 0.1      | 16.10.2020    | Namid Marxen   | created                    |
 | 1.0      | 10.11.2020    | Namid Marxen   | Final version              |
 
-
-# 1. Changelog
-
 # 2. Scope
+
+The STP (System Test Plan) specifies the test strategy and test planning. It references tests to be performed to verify the accordance of the demanded features given by the SRS (System Requirements Specification) to the implemented features. The document derived from the STP is the STR (System Test Report) where additionally the results are given.
 
 # 3. Definitions
 
