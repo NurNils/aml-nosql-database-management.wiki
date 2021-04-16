@@ -20,8 +20,7 @@
     * [Testsuite <TS-003> Graphical User Interface>](#TS-003)
         * [<TC-003-001> (Name des ersten Testcase)](#TC-003-001)
         * [<TC-003-002> (Name des zweiten Testcase)](#TC-003-002)
-* [2. Product Requirements](#2-product-requirements)
-    * [2.1 /LF10/Graphical User Interface](#21-lf10graphical-user-interface)
+
 
 # Changelog
 | Version  | Date          | Author         | Comment                    |
