@@ -34,6 +34,12 @@ The STP (System Test Plan) specifies the test strategy and test planning. It ref
 
 # 3. Definitions
 
+<b>TC</b> Testcase
+
+<b>TS</b> Testsuite
+
+<b>MC</b> Multicast
+
 # 4. Product Names and Attributes
 
 # 5. Features
