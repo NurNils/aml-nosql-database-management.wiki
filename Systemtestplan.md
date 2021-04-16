@@ -44,10 +44,18 @@ The STP (System Test Plan) specifies the test strategy and test planning. It ref
 The following requirements must be verified, as long as they are not classified as “not to be tested”. This table shows the test coverage between functionality and test suites or test cases.
 | Requirement-ID| Description| Priority| Testsuite ID|
 | -------- |---------------|----------------|----------------------------|
-| LF10: Graphical User Interface      | The GUI provides the user with information about the saved files and the ability to edit, delete, download or upload files with the GUI. | A   |TS-001|
-| LF20: Upload files | The user should have the ability to upload files that are saved locally on the computer of the user with the help of a browser and the graphical user interface. The system should be able to detect if the chosen file is an .aml file and only allow to upload AML files.| A   | TS-001|
-| LF30: Conversion from XML to JSON | Uploaded file is converted to a JSON format, so it can be saved in a MongoDB database. One JSON okbject contains the entire file content as a string. | A | TS-001|
-| LF40: Search for files | -Search for entries by by ID<br>-Filter files by different parameters, e.g. upload date    | A   | TS-001|
+| LF10: Graphical User Interface      | The GUI provides the user with information about the saved files and the ability to edit, delete, download or upload files with the GUI | A   |TS-001|
+| LF20: Upload files | Upload local .aml files to the server. | A   | TS-001|
+| LF30: Conversion from XML to JSON | Uploaded file is converted to a JSON format, so it can be saved in a MongoDB database. One JSON object contains the entire file content as a string. | A | TS-001|
+| LF40: Search for files | -Search for entries by by ID<br>-Filter files by different parameters, e.g. upload date| A | TS-001|
+| LF50: List all files | All saved files are listed for the user. Displayed entries provide access to entry-specific functions listed below | A | TS-001|
+| LF60: Download files | Download a previously uploaded file through the browser.| A | TS-001|
+| LF70: Edit files | Uploaded files can be edited and saved within the browser | A | TS-001|
+| LF80: Delete files | Delete uploaded file from server through a confirmation dialog. | A | TS-001|
+| LF90: Info Page | The Info page lists and explains the functions of the web interface. | A | TS-001|
+| LF100: Database | Files are stored in a MongoDB | A | TS-001|
+| LF110: REST API| The User can access the following functions through a REST API: ![REST API](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/rest-api.png "API") | A | TS-001|
+
 
 
 
