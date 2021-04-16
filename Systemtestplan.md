@@ -1,5 +1,5 @@
 # Contents
-* [Changelog] (#1-Scope)
+* [Changelog](#1-Scope)
 * [Scope] (#scope)
 * [Definitions] (#definitions)
 * [Product Names and Attributes] (#productNames)
