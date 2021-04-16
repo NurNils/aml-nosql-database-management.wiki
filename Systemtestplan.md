@@ -25,8 +25,7 @@
 # 1. Changelog
 | Version  | Date          | Author         | Comment                    |
 | -------- |---------------|----------------|----------------------------|
-| 0.1      | 16.10.2020    | Namid Marxen   | created                    |
-| 1.0      | 10.11.2020    | Namid Marxen   | Final version              |
+| 0.1      | 16.4.2021    | Johannes Timter   | created                    |
 
 # 2. Scope
 
@@ -38,11 +37,15 @@ The STP (System Test Plan) specifies the test strategy and test planning. It ref
 
 <b>TS</b> Testsuite
 
-<b>MC</b> Multicast
-
 # 4. Product Names and Attributes
 
 # 5. Features
+
+The following requirements must be verified, as long as they are not classified as “not to be tested”. This table shows the test coverage between functionality and test suites or test cases.
+| Requirement-ID| Description| Priority| Testsuite ID|
+| -------- |---------------|----------------|----------------------------|
+| 0.1      | 16.4.2021    | Johannes Timter   | created                    |
+
 
 # 6. Test Preparation Strategies
 
