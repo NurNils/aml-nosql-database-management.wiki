@@ -52,3 +52,9 @@
 # 11. References/Standards
 
 # 12. Testcases
+
+## Testsuite 1 (#TS-001)
+
+## Testsuite 2 (#TS-002)
+
+## Testsuite 3 (#TS-003)
