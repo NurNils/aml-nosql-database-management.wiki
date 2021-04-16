@@ -2,7 +2,7 @@
 * [Changelog](#1-Changelog)
 * [Scope](#2-Sope)
 * [Definitions](#3-Definitions)
-* [Product Names and Attributes](#productNames)
+* [Product Names and Attributes](#4-Product-Names-and-Attributes)
 * [Features](#features)
 * [Test Preparation Strategies](#testprepStrategies)
 * [Test Execution Strategies](#testexecStrategies)
@@ -32,4 +32,7 @@
 
 # 2. Scope
 
-# 2. Definitions
+# 3. Definitions
+
+# 4. Product Names and Attributes
+
