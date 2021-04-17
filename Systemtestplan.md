@@ -66,6 +66,7 @@ The following equipment is required to execute the tests:
 * A PC with Windows 7 or higher
 * Installed AutomationML Editor [(Download)](https://www.automationml.org/o.red/uploads/dateien/1581316979-AMLEditor%205.3.3.SetupX64.zip)
 * Internet Access and a current version of Google Chrome, Mozilla Firefox or Microsoft Edge
+* To test the REST API, the program Postman is required. [(Download)](https://www.postman.com/downloads/)
 
 # 8. Test Schedule and Planning
 
