@@ -128,7 +128,7 @@ Deadline for the project is at the end of May 2021. By finishing our Systemtestr
 | -------- |---------------|----------------|
 | 1      | Balluff_ProductLibrary_CAEX3_221020.aml | valid |
 
-### Testcase &lt;TC.GUI.003.F&gt; (File upload with valid file)
+### Testcase &lt;TC.GUI.003.F&gt; (File upload with invalid file)
 
 | Testcase ID: | TC.GUI.003.F|
 | -------- |---------------|
@@ -144,10 +144,35 @@ Deadline for the project is at the end of May 2021. By finishing our Systemtestr
 | 2      | Use the "Datei auswählen" button to open the file selection dialogue.  | File selection dialogue window opens|
 | 3      | Here, try to select a file that is not an .aml or .xml file and click "open".| The file dialogue doesn't display any files that aren't|
 
-<b>Testdata:</b> none
+<b>Testdata:</b> 
 
 | Dataset | File | is Valid | 
 | -------- |---------------|----------------|
 | 1      | 03_Verzweigungen_Schleifen.pdf | invalid |
+
+### Testcase &lt;TC.GUI.004.F&gt; (Search for files)
+
+| Testcase ID: | TC.GUI.004.F|
+| -------- |---------------|
+| Testcase Name:    | Search for files | 
+| Requirement ID(s):      | LF10, LF40 | 
+| Description:      | The test case verifies that the system allows the user to search for uploaded files using the name |
+
+<b>Test Steps:</b> 
+
+| Step | Action| Expected Result|
+| -------- |---------------|----------------|
+| 1      | Upload files with the following names: "TINF19C_AML_Library.aml" and Balluff_ProductLibrary_CAEX3_221020.aml | Files are uploaded successfully |
+| 2      | Use the "Filter" text field on the top left side of the home screen and enter the given search term  | Results are filtered according to the searchterm |
+
+<b>Testdata:</b> 
+
+| Dataset | Searchterm | is Valid | 
+| -------- |---------------|----------------|
+| 1      | Library | valid, 2 results |
+| 2      | TINF19C_AML_Library.a| valid, 1 results |
+| 1      | ad | valid, 0 results |
+| 1      | 	Balluff_ProductLibrary_CAEX3_221020.aml | valid, 1 results |
+
 
 ## Testsuite &lt;TS.REST&gt;: REST API> (#TS-002)
