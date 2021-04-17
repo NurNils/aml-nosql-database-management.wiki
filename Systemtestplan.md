@@ -195,6 +195,31 @@ Deadline for the project is at the end of May 2021. By finishing our Systemtestr
 | -------- |---------------|----------------|
 | 1      | Balluff_ProductLibrary_CAEX3_221020.aml | valid
 
+| Testcase ID: | TC.GUI.006.F|
+| -------- |---------------|
+| Testcase Name:    | Edit file save | 
+| Requirement ID(s):      | LF10, LF50, LF70 | 
+| Description:      | The test case verifies that the system allows the user to edit files  |
+
+<b>Test Steps:</b> 
+
+| Step | Action| Expected Result|
+| -------- |---------------|----------------|
+| 1      | Click the "Edit" icon on the right side of a file entry  | The "Edit file" dialogue opens.  |
+| 2      | Click on the "Name" field and change the name of the file  | Filename changes within the "Edit file" dialogue |
+| 3      | Click on the "content" field and change the content of the file  | The file content changes within the "Edit file" dialogue |
+| 4      | Click on the "Upload" button in the bottom right corner  | The changes are uploaded to the database |
+| 5      | Open the edited file again in an edit window | The changes that have been applied can be observed |
+| 6      | Repeat steps 1-3 | - |
+| 7      | Click on the "Cancel" button in the bottom right corner | The "Edit file" dialogue closes and no changes are commited to the database |
+| 8      | Open the edited file again in an edit window | Confirm that the changes have not been applied |
+
+
+<b>Testdata:</b> 
+
+| Dataset | File| is Valid | 
+| -------- |---------------|----------------|
+| 1      | Balluff_ProductLibrary_CAEX3_221020.aml | valid
 
 
 ## Testsuite &lt;TS.REST&gt;: REST API> (#TS-002)
