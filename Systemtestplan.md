@@ -93,7 +93,7 @@ Deadline for the project is at the end of May 2021. By finishing our Systemtestr
 | Testcase ID: | TC.GUI.001.F|
 | -------- |---------------|
 | Testcase Name:      | Basic verification of GUI | 
-| Requirement ID(s):      | LF10 | 
+| Requirement ID(s):      | LF10, LF50 | 
 | Description:      | The test case verifies that the GUI displays basic information about the uploaded aml files and offers the user access to the baisc functions for aml files |
 
 <b>Test Steps:</b> 
@@ -174,6 +174,27 @@ Deadline for the project is at the end of May 2021. By finishing our Systemtestr
 | 3      | adasdasdas dqwqwdqwd qwdqw | valid, 0 results |
 | 4      | 	Balluff_ProductLibrary_CAEX3_221020.aml | valid, 1 results |
 | 5      | 	&lt;empty String&gt; | valid, 2 results |
+
+| Testcase ID: | TC.GUI.005.F|
+| -------- |---------------|
+| Testcase Name:    | Download files | 
+| Requirement ID(s):      | LF10, LF50, LF60 | 
+| Description:      | The test case verifies that the system allows the user to download files  |
+
+<b>Test Steps:</b> 
+
+| Step | Action| Expected Result|
+| -------- |---------------|----------------|
+| 1      | Filter for a file with the following name: "TINF19C_AML_Library.aml" and "Balluff_ProductLibrary_CAEX3_221020.aml" | Expected File is displayed in table |
+| 2      | Click the "Download" icon on the right side of the file entry  | The file download starts through the browser |
+| 3      | Wait for the download to finish  | The file is downloaded through the browser. "File downloaded successfully" popup appears briefly. |
+
+<b>Testdata:</b> 
+
+| Dataset | File| is Valid | 
+| -------- |---------------|----------------|
+| 1      | Balluff_ProductLibrary_CAEX3_221020.aml | valid
+
 
 
 ## Testsuite &lt;TS.REST&gt;: REST API> (#TS-002)
