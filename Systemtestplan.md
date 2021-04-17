@@ -4,22 +4,16 @@
 * [Definitions](#3-Definitions)
 * [Product Names and Attributes](#4-Product-Names-and-Attributes)
 * [Features](#5-features)
-* [Test Preparation Strategies](#6-Test-Preparation-Strategies)
-* [Test Execution Strategies](#7-Test-Execution-Strategies)
-* [Test Equipment](#8-Test-Equipment)
-* [Test Schedule](#9-Test-Schedule)
-* [Test Planning](#10-Test-Planning)
-* [References/Standards](#11-References/Standards)
-* [Testcases](#12-Testcases)
-    * [Testsuite &lt;TS-001&gt; DD2AML Database>](#TS-001)
+* [Test Preparation Strategies](#6-Test-Preparation-and-Execution-Strategies)
+* [Test Equipment](#7-Test-Equipment)
+* [Test Schedule](#8-Test-Schedule-and-Planning)
+* [Testcases](#9-Testcases)
+    * [Testsuite &lt;TS-001&gt; Graphical User Interface>](#TS-001)
         * [&lt;TC-001-001&gt; Name des ersten Testcase](#TC-001-001)
         * [&lt;TC-001-002&gt; Name des zweiten Testcase](#TC-001-002)
-    * [Testsuite &lt;TS-002&gt; DD2AML REST API>] (#TS-002)
+    * [Testsuite &lt;TS-002&gt; REST API>] (#TS-002)
         * [&lt;TC-002-001&gt; Name des ersten Testcase](#TC-002-001)
         * [&lt;TC-002-002&gt; Name des zweiten Testcase](#TC-002-002)
-    * [Testsuite &lt;TS-003&gt; Graphical User Interface>](#TS-003)
-        * [&lt;TC-003-001&gt; Name des ersten Testcase](#TC-003-001)
-        * [&lt;TC-003-002&gt; Name des zweiten Testcase](#TC-003-002)
 
 
 # 1. Changelog
@@ -54,28 +48,77 @@ The following requirements must be verified, as long as they are not classified 
 | LF80: Delete files | Delete uploaded file from server through a confirmation dialog. | A | TS-001|
 | LF90: Info Page | The Info page lists and explains the functions of the web interface. | A | TS-001|
 | LF100: Database | Files are stored in a MongoDB | A | TS-001|
-| LF110: REST API| The User can access the following functions through a REST API: ![REST API](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/rest-api.png "API") | A | TS-001|
+| LF110: REST API| The User can access the following functions through a REST API: ![REST API](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/blob/master/PROJECT/SRS%20(System%20Requirements%20Specification)/assets/rest-api.png "API") | A | TS-002|
+
+# 6. Test Preparation and Execution Strategies
+
+The organisation and preparation of tests will be based on application use cases. We will separate the two  ways the user can interact with the application:
+* The Graphical User Interface can be accessed through one of the current popular web browsers and contains all functions documented in the SRS. For the management of AML files we provide the user with many functions such as upload, edit, search, download and deletion of uploaded files. Each of these functions needs to be tested by using equivalence classes that contain expected/valid and unexpected/invalid user input/behavior. In case of valid input we expect the GUI to perform the promised action and leave our database in a consistent state. In case of invalid input we expect the user to receive feedback based in his error.
+* The REST Api (as described in LF110) provides access to the most basic functions of our product through the classic REST calls GET, POST, PUT, and DELETE. We need to ensure execution of the functions in case of valid input, and at least the return of the correct HTTP-code in case of invalid user input or a backend error.
+
+Since none of the tests interact or block each other, the tests will be executed in order of documentation.
+
+# 7. Test Equipment
+
+The following equipment is required to execute the tests:
+* A PC with Windows 7 or higher
+* Installed AutomationML Editor [(Download)](https://www.automationml.org/o.red/uploads/dateien/1581316979-AMLEditor%205.3.3.SetupX64.zip)
+* Internet Access and a current version of Google Chrome, Mozilla Firefox or Microsoft Edge
+
+# 8. Test Schedule and Planning
+
+| Task     | Date | Estimated Time  | Author | Technical Support        |
+| -------- |---------------|---------------|----------------|----------------------------|
+| Systemtestplan (STP) | 16.4.2021 | 8 hours | Johannes Timter   | -              |
+| Module tests (Testssuites) | 17.4.2021 | 5 hours | Johannes Timter   | -              |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Graphical User Interface | 17.4.2021 | 4 hours | Johannes Timter   | Nils-Christopher Wiesenauer              |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;REST API | 17.4.2021 | 1 hours | Johannes Timter   | Namid-Fero Marxen        |
+| Systemtestreport (STP) | 25.4.2021 | 8 hours | Johannes Timter   | -              |
+
+Deadline for the project is at the end of May 2021. By finishing our Systemtestreport by the end of April we still have an entire Month of time to refactor and correct any detected errors. For the execution of the tests the test-manager will be supported by the system-architect and the product manager.
+
+| Testsuite | Test objective | Testplan Creator  | Testplan Reviewer | Test executor        |Testreport Creator        |
+| -------- |---------------|---------------|----------------|----------------------------|----------------|
+| TS.GUI| Graphical User Interface | Johannes Timter | Nils-Christopher Wiesenauer   | Johannes Timter, Nils-Christopher Wiesenauer | Johannes Timter |
+| TS.REST| REST API | Johannes Timter | Nils-Christopher Wiesenauer   | Johannes Timter, Namid-Fero Marxen | Johannes Timter |
+
+# 9. Testcases
+
+## Testsuite &lt;TS.GUI&gt;: Graphical User Interface> (#TS-001)
+
+### Testcase &lt;TC.GUI.001.F&gt; (Basic verification of GUI)
+
+| Testcase ID: | TC.GUI.001.F|
+| -------- |---------------|
+| Testcase Name:      | Basic verification of GUI | 
+| Requirement ID(s):      | LF10 | 
+| Description:      | The test case verifies that the GUI displays basic information about the uploaded aml files and offers the user access to the baisc functions for aml files |
+
+<b>Test Steps:</b> 
+
+| Step | Action| Expected Result|
+| -------- |---------------|----------------|
+| 1      | Install the AML NoSQL Database Manangement on your local machine. Use npm start to start to install the components. Open the GUI by using your preferred browser to open localhost:4200 | Installation and Startup finishes successully. The homepage of the AML NoSQL Database Manangement tool is displayed   |
+| 2      | Scroll down the page and take a look at the displayed files that are listed in the table | Every uploaded file is displayed in the table. The following information is displayed about each entry/file in the table: ID, Filename, Filesize in bytes, Upload Data.|
+| 3      | Take a look  at the right edge of an entry in the file table | The following buttons should be available to click: Edit, Download, Delete. On hovering over the buttons, a tooltip should show up|
+
+<b>Testdata:</b> none
+
+### Testcase &lt;TC.GUI.002.F&gt; (Basic verification of GUI)
+
+| Testcase ID: | TC.GUI.001.F|
+| -------- |---------------|
+| Testcase Name:      | Basic verification of GUI | 
+| Requirement ID(s):      | LF10 | 
+| Description:      | The test case verifies that the GUI displays basic information about the uploaded aml files and offers the user access to the baisc functions for aml files |
+
+Test Steps: 
+
+| Step | Action| Expected Result|
+| -------- |---------------|----------------|
+| 1      | Install the AML NoSQL Database Manangement on your local machine. Use npm start to start to install the components. Open the GUI by using your preferred browser to open localhost:4200 | Installation and Startup finishes successully. The homepage of the AML NoSQL Database Manangement tool is displayed   |
+| 2      | Scroll down the page and take a look at the displayed files that are listed in the table | Every uploaded file is displayed in the table. The following information is displayed about each entry/file in the table: ID, Filename, Filesize in bytes, Upload Data.|
+| 3      | Take a look  at the right edge of an entry in the file table | The following buttons should be available to click: Edit, Download, Delete. On hovering over the buttons, a tooltip should show up|
 
 
-
-
-
-# 6. Test Preparation Strategies
-
-# 7. Test Execution Strategies
-
-# 8. Test Equipment
-
-# 9. Test Schedule
-
-# 10. Test Planning
-
-# 11. References/Standards
-
-# 12. Testcases
-
-## Testsuite 1 (#TS-001)
-
-## Testsuite 2 (#TS-002)
-
-## Testsuite 3 (#TS-003)
+## Testsuite &lt;TS.REST&gt;: REST API> (#TS-002)
