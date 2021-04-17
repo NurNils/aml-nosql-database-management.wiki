@@ -176,6 +176,8 @@ Deadline for the project is at the end of May 2021. By finishing our Systemtestr
 | 4      | 	Balluff_ProductLibrary_CAEX3_221020.aml | valid, 1 results |
 | 5      | 	&lt;empty String&gt; | valid, 2 results |
 
+### Testcase &lt;TC.GUI.005.F&gt; (Download files)
+
 | Testcase ID: | TC.GUI.005.F|
 | -------- |---------------|
 | Testcase Name:    | Download files | 
@@ -195,6 +197,8 @@ Deadline for the project is at the end of May 2021. By finishing our Systemtestr
 | Dataset | File| is Valid | 
 | -------- |---------------|----------------|
 | 1      | Balluff_ProductLibrary_CAEX3_221020.aml | valid
+
+### Testcase &lt;TC.GUI.006.F&gt; (Edit file save)
 
 | Testcase ID: | TC.GUI.006.F|
 | -------- |---------------|
@@ -222,6 +226,7 @@ Deadline for the project is at the end of May 2021. By finishing our Systemtestr
 | -------- |---------------|----------------|
 | 1      | Balluff_ProductLibrary_CAEX3_221020.aml | valid
 
+### Testcase &lt;TC.GUI.007.F&gt; (Delete files)
 
 | Testcase ID: | TC.GUI.007.F|
 | -------- |---------------|
@@ -242,9 +247,11 @@ Deadline for the project is at the end of May 2021. By finishing our Systemtestr
 | -------- |---------------|----------------|
 | 1      | Balluff_ProductLibrary_CAEX3_221020.aml | valid
 
+### Testcase &lt;TC.GUI.008.F&gt; (Info page)
+
 | Testcase ID: | TC.GUI.008.F|
 | -------- |---------------|
-| Testcase Name:    | Delete files | 
+| Testcase Name:    | Info page | 
 | Requirement ID(s):      | LF10, LF50, LF90 | 
 | Description:      | The test case verifies that info page display a short tutorial for the user  |
 
