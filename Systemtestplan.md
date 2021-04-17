@@ -269,8 +269,12 @@ Deadline for the project is at the end of May 2021. By finishing our Systemtestr
 
 | Step | Action| Expected Result|
 | -------- |---------------|----------------|
-| 1      | Use the GUI to upload two files | Twi files are uploaded and visible in the table in the home page|
-| 2      | Open Postman and send the following GET request: localhost:3000/file | Observe that the files that are present in the database are returned in the following format: ```javascript
+| 1      | Use the GUI to upload two files | Two files are uploaded and visible in the table in the home page|
+| 2      | Open Postman and send the following GET request: localhost:3000/file | Verify that the two files that are present in the database are returned in the format as seen below, along with HTTP-Code 200. |
+| 3      | Open Postman and send the following GET request: localhost:3000/file?id=0 | Verify that only the first uploaded file is returned in the format below, along with HTTP-Code 200. |
+
+
+```javascript
 {
     "status": "success",
     "data": [
@@ -284,3 +288,20 @@ Deadline for the project is at the end of May 2021. By finishing our Systemtestr
     ]
 }
 ```
+
+### Testcase &lt;TC.REST.002.F&gt; (Verification of REST API DELETE call)
+
+| Testcase ID: | TC.REST.002.F|
+| -------- |---------------|
+| Testcase Name:      | Verification of REST API DELETE call | 
+| Requirement ID(s):      | LF110, LF100, LF30 | 
+| Description:      | The test case verifies that the REST API DELETE call works as documented in the SRS|
+
+<b>Test Steps:</b> 
+
+| Step | Action| Expected Result|
+| -------- |---------------|----------------|
+| 1      | Use the GUI to upload two files | Two files are uploaded and visible in the table in the home page|
+| 2      | Open Postman and send the following GET request: localhost:3000/file | Verify that the two files that are present in the database are returned in the format as seen below, along with HTTP-Code 200. |
+| 3      | Send send the following DELETE request: localhost:3000/file?id=0 | Verify that the deleted file is returned in the format below, along with HTTP-Code 200. |
+| 2      | Send the following GET request: localhost:3000/file | Verify only the not deleted file is returned in the format as seen below, along with HTTP-Code 200. |
