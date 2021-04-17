@@ -31,6 +31,8 @@ The STP (System Test Plan) specifies the test strategy and test planning. It ref
 
 <b>TS</b> Testsuite
 
+<b>GUI</b> Graphical User Interface
+
 # 4. Product Names and Attributes
 
 # 5. Features
