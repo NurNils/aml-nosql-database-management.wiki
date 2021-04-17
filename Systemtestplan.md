@@ -106,21 +106,48 @@ Deadline for the project is at the end of May 2021. By finishing our Systemtestr
 
 <b>Testdata:</b> none
 
-### Testcase &lt;TC.GUI.002.F&gt; (Basic verification of GUI)
+### Testcase &lt;TC.GUI.002.F&gt; (File upload with valid file)
 
-| Testcase ID: | TC.GUI.001.F|
+| Testcase ID: | TC.GUI.002.F|
 | -------- |---------------|
-| Testcase Name:      | Basic verification of GUI | 
-| Requirement ID(s):      | LF10 | 
-| Description:      | The test case verifies that the GUI displays basic information about the uploaded aml files and offers the user access to the baisc functions for aml files |
+| Testcase Name:    | File upload with valid file | 
+| Requirement ID(s):      | LF10, LF20 | 
+| Description:      | The test case verifies that the system allows the user to upload .aml and .xml files to the database |
 
-Test Steps: 
+<b>Test Steps:</b> 
 
 | Step | Action| Expected Result|
 | -------- |---------------|----------------|
-| 1      | Install the AML NoSQL Database Manangement on your local machine. Use npm start to start to install the components. Open the GUI by using your preferred browser to open localhost:4200 | Installation and Startup finishes successully. The homepage of the AML NoSQL Database Manangement tool is displayed   |
-| 2      | Scroll down the page and take a look at the displayed files that are listed in the table | Every uploaded file is displayed in the table. The following information is displayed about each entry/file in the table: ID, Filename, Filesize in bytes, Upload Data.|
-| 3      | Take a look  at the right edge of an entry in the file table | The following buttons should be available to click: Edit, Download, Delete. On hovering over the buttons, a tooltip should show up|
+| 1      | Go to the homepage and click the "Upload" button on the top right side.| "Upload file" dialogue window opens|
+| 2      | Use the "Datei auswählen" button to open the file selection dialogue.  | File selection dialogue window opens|
+| 3      | Here, select an .aml or .xml file and click "open".| "File upload successful" popup opens |
 
+<b>Testdata:</b> none
+
+| Dataset | File | is Valid | 
+| -------- |---------------|----------------|
+| 1      | Balluff_ProductLibrary_CAEX3_221020.aml | valid |
+
+### Testcase &lt;TC.GUI.003.F&gt; (File upload with valid file)
+
+| Testcase ID: | TC.GUI.003.F|
+| -------- |---------------|
+| Testcase Name:    | File upload with invalid file | 
+| Requirement ID(s):      | LF10, LF20 | 
+| Description:      | The test case verifies that the system doesn't allow the user to upload files other than .aml and .xml files |
+
+<b>Test Steps:</b> 
+
+| Step | Action| Expected Result|
+| -------- |---------------|----------------|
+| 1      | Go to the homepage and click the "Upload" button on the top right side.| "Upload file" dialogue window opens|
+| 2      | Use the "Datei auswählen" button to open the file selection dialogue.  | File selection dialogue window opens|
+| 3      | Here, try to select a file that is not an .aml or .xml file and click "open".| The file dialogue doesn't display any files that aren't|
+
+<b>Testdata:</b> none
+
+| Dataset | File | is Valid | 
+| -------- |---------------|----------------|
+| 1      | 03_Verzweigungen_Schleifen.pdf | invalid |
 
 ## Testsuite &lt;TS.REST&gt;: REST API> (#TS-002)
