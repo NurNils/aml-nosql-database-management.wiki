@@ -222,4 +222,65 @@ Deadline for the project is at the end of May 2021. By finishing our Systemtestr
 | 1      | Balluff_ProductLibrary_CAEX3_221020.aml | valid
 
 
+| Testcase ID: | TC.GUI.007.F|
+| -------- |---------------|
+| Testcase Name:    | Delete files | 
+| Requirement ID(s):      | LF10, LF50, LF80 | 
+| Description:      | The test case verifies that the system allows the user to delete uploaded files  |
+
+<b>Test Steps:</b> 
+
+| Step | Action| Expected Result|
+| -------- |---------------|----------------|
+| 1      | Upload a file using the previously described upload function  | The file is uploaded and displayed within the table  |
+| 2      | Click on the "Delete" icon of the file  | File is deleted from the database. File disappears from the table. Popup with "File deleted successfully" appears briefly |
+
+<b>Testdata:</b> 
+
+| Dataset | File| is Valid | 
+| -------- |---------------|----------------|
+| 1      | Balluff_ProductLibrary_CAEX3_221020.aml | valid
+
+| Testcase ID: | TC.GUI.008.F|
+| -------- |---------------|
+| Testcase Name:    | Delete files | 
+| Requirement ID(s):      | LF10, LF50, LF90 | 
+| Description:      | The test case verifies that info page display a short tutorial for the user  |
+
+<b>Test Steps:</b> 
+
+| Step | Action| Expected Result|
+| -------- |---------------|----------------|
+| 1      | In the navigation bar, click in the "i" Icon  | The "Info und Tutorial" page is displayed. You can see basis instructions on how to use the AML NoSQL Database Manangement site   |
+
+<b>Testdata:</b> none
+
 ## Testsuite &lt;TS.REST&gt;: REST API> (#TS-002)
+
+### Testcase &lt;TC.REST.001.F&gt; (Verification of REST API GET calls)
+
+| Testcase ID: | TC.REST.001.F|
+| -------- |---------------|
+| Testcase Name:      | Verification of REST API GET calls | 
+| Requirement ID(s):      | LF110, LF100, LF30 | 
+| Description:      | The test case verifies that the REST API GET calls work as documented in the SRS|
+
+<b>Test Steps:</b> 
+
+| Step | Action| Expected Result|
+| -------- |---------------|----------------|
+| 1      | Use the GUI to upload two files | Twi files are uploaded and visible in the table in the home page|
+| 2      | Open Postman and send the following GET request: localhost:3000/file | Observe that the files that are present in the database are returned in the following format: ```javascript
+{
+    "status": "success",
+    "data": [
+        {
+            "id": 1,
+            "_id": "607ac61fa343b421f0dd2f7c",
+            "name": "TINF19C_AML_Library.aml",
+            "date": "2021-04-17T11:27:27.044Z",
+            "size": 202301
+        }
+    ]
+}
+```
