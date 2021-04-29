@@ -2,7 +2,7 @@
 - [1. SRS (System Requirements Specification)](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/wiki/1.-SRS-(System-Requirements-Specification))
 - [2. SAS (System Architecuture Specification)](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/wiki/2.-SAS-(System-Architecuture-Specification))
 - [3. MODs (Modul Documentations)](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/wiki/3.-MODs-(Modul-Documentations))
-  - [3.1 MOD.001 REST API (Backend)](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/wiki/3.1-MOD.001-REST-API-(Backend))
+  - [3.1 MOD.001 : REST API (Backend)](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/wiki/3.1-MOD.001-:-REST-API-(Backend))
     - [3.1.1 SUBMOD.001.001 : Get AML Files](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/wiki/3.1.1--SUBMOD.001.001-:-Get-AML-Files)
     - [3.1.2 SUBMOD.001.002 : Upload AML File](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/wiki/3.1.2--SUBMOD.001.002-:-Upload-AML-File)
     - [3.1.3 SUBMOD.001.003 : Get AML File by id](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/wiki/3.1.3--SUBMOD.001.003-:-Get-AML-File-by-id)
