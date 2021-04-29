@@ -14,4 +14,4 @@
     - [3.3.2 SUBMOD.003.002 : Paging](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/wiki/3.3.2--SUBMOD.003.002-:-Paging)
 - [4. MM (Meeting Minutes)](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/wiki/4.-MM-(Meeting-Minutes))
 - [5. User Manual](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/wiki/5.-User-Manual)
-- [Systemtestplan](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/wiki/Systemtestplan)
+- [6. Systemtestplan](https://github.com/NurNils/TINF19C_Team_5_AML_Database_Management/wiki/Systemtestplan)
