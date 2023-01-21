@@ -1,6 +1,6 @@
 # AML NoSQL Database Management
  
-![Logo](https://github.com/NurNils/aml-nosql-database-management/SOURCE/FRONTEND/aml-database-management/src/assets/images/logo.jpg)
+![Logo](https://github.com/NurNils/aml-nosql-database-management/blob/master/SOURCE/FRONTEND/aml-database-management/src/assets/images/logo.jpg?raw=true)
 
 Welcome to the AML NoSQL Database Management Project.
 
